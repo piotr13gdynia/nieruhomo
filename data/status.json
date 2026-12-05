@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T19:02:04+00:00",
+ "run_at": "2026-12-05T02:25:47+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,16 +12,16 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 16,
+   "found": 49,
+   "matched": 14,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
-   "found": 35,
-   "matched": 9,
+   "found": 37,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 37,
-   "matched": 10,
+   "matched": 12,
    "error": null,
    "search": "Mieszkania"
   },
@@ -81,92 +81,36 @@
    "source": "komornik",
    "search": "Licytacje komornicze",
    "url": "https://licytacje.komornik.pl/wyszukiwarka-licytacji",
-   "found": 329,
+   "found": 330,
    "matched": 52,
    "error": null
   }
  ],
- "new": 26,
- "drops": 6,
+ "new": 4,
+ "drops": 1,
  "new_keys": [
-  "otodom:68707553",
-  "otodom:68707469",
-  "otodom:68707261",
-  "otodom:68707174",
-  "otodom:68707142",
-  "otodom:68707143",
-  "otodom:68707133",
-  "otodom:68706814",
-  "otodom:68706501",
-  "olx:1116804307",
-  "olx:1116793003",
-  "olx:1116760932",
-  "olx:1116740600",
-  "gratka:49947713",
-  "gratka:49947639",
-  "gratka:49946777",
-  "gratka:49946523",
-  "gratka:49945631",
-  "gratka:49945491",
-  "gratka:49944775",
-  "gratka:49944739",
-  "gratka:49944057",
-  "morizon:mzn2048508029",
-  "morizon:mzn2048507900",
-  "morizon:mzn2048466221",
-  "otodom:68707180"
+  "otodom:68707623",
+  "olx:1116838239",
+  "gratka:49947971",
+  "morizon:mzn2048508127"
  ],
  "drop_events": [
   {
-   "key": "olx:1102850823",
-   "old": 800000.0,
-   "new": 795000.0
-  },
-  {
-   "key": "olx:1108820866",
-   "old": 731085.0,
-   "new": 689000.0
-  },
-  {
-   "key": "morizon:mzn2048300039",
-   "old": 649000.0,
-   "new": 639000.0
-  },
-  {
-   "key": "morizon:mzn2048309990",
-   "old": 779000.0,
-   "new": 699000.0
-  },
-  {
-   "key": "morizon:mzn2048300056",
-   "old": 679000.0,
-   "new": 660000.0
-  },
-  {
-   "key": "morizon:mzn2048360572",
-   "old": 779000.0,
-   "new": 760000.0
+   "key": "morizon:mzn2048223028",
+   "old": 740000.0,
+   "new": 715000.0
   }
  ],
  "new_deals": [
-  "olx:1108820866",
-  "otodom:68707553",
-  "otodom:68707469",
-  "otodom:68707143",
-  "olx:1116740600",
-  "gratka:49947713",
-  "gratka:49945631",
-  "gratka:49945491",
-  "gratka:49944775",
-  "gratka:49944739",
-  "morizon:mzn2048508029"
+  "gratka:49947971",
+  "morizon:mzn2048508127"
  ],
  "details": {
   "checked": 10,
   "errors": 0
  },
  "groups_rated": 95,
- "market_size": 18222,
+ "market_size": 18282,
  "requests": 19,
  "notifications": {}
 }
