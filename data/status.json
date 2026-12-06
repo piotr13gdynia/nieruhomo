@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-06T13:27:24+00:00",
+ "run_at": "2026-12-06T21:51:47+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 12,
+   "matched": 7,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 50,
-   "matched": 16,
+   "found": 47,
+   "matched": 12,
    "error": null,
    "search": "Mieszkania"
   },
@@ -28,8 +28,8 @@
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
-   "found": 37,
-   "matched": 5,
+   "found": 36,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
@@ -86,48 +86,37 @@
    "error": null
   }
  ],
- "new": 14,
- "drops": 1,
+ "new": 10,
+ "drops": 0,
  "new_keys": [
-  "otodom:68709890",
-  "otodom:68709856",
-  "otodom:68709843",
-  "otodom:68709795",
-  "otodom:68709742",
-  "otodom:68709647",
-  "otodom:68709529",
-  "otodom:68709509",
-  "otodom:68709397",
-  "olx:1117133202",
-  "olx:1117120349",
-  "olx:1103190930",
-  "gratka:49974083",
-  "morizon:mzn2048510248"
+  "otodom:68710488",
+  "otodom:68710483",
+  "otodom:68710186",
+  "otodom:68710114",
+  "otodom:68710081",
+  "otodom:68709993",
+  "olx:1085794906",
+  "olx:1117176865",
+  "olx:1117138335",
+  "morizon:mzn2048450892"
  ],
- "drop_events": [
-  {
-   "key": "olx:1102698149",
-   "old": 785000.0,
-   "new": 775000.0
-  }
- ],
+ "drop_events": [],
  "new_deals": [
-  "otodom:68709890",
-  "otodom:68709856",
-  "otodom:68709795",
-  "otodom:68709742",
-  "otodom:68709529",
-  "otodom:68709397",
-  "olx:1117120349",
-  "gratka:49974083",
-  "morizon:mzn2048510248"
+  "otodom:68710186",
+  "otodom:68710114",
+  "otodom:68710081",
+  "otodom:68709993",
+  "olx:1085794906",
+  "olx:1117176865",
+  "olx:1117138335",
+  "morizon:mzn2048450892"
  ],
  "details": {
   "checked": 10,
   "errors": 0
  },
  "groups_rated": 95,
- "market_size": 18618,
+ "market_size": 18710,
  "requests": 19,
  "notifications": {}
 }
