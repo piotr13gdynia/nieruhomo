@@ -33,7 +33,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-10-18T22:59:54+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "74705": {
   "id": "74705",
@@ -69,7 +69,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-10-19T13:11:10+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "90657": {
   "id": "90657",
@@ -87,7 +87,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-10-21T13:47:09+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "91325": {
   "id": "91325",
@@ -105,7 +105,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-10-26T19:56:28+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "91391": {
   "id": "91391",
@@ -123,43 +123,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-10-27T12:08:49+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
- },
- "92344": {
-  "id": "92344",
-  "title": "spółdzielczy lokal mieszkalny",
-  "url": "https://licytacje.komornik.pl/licytacje/92344",
-  "price": 478920.0,
-  "estimate": 718380.0,
-  "date": "2026-12-14T10:00:00+01:00",
-  "end": "2026-12-21T10:00:00+01:00",
-  "address": "ul.Budy 5/41, 01-466 Warszawa",
-  "city": "Warszawa",
-  "province": "mazowieckie",
-  "category": "mieszkanie",
-  "electronic": true,
-  "share": false,
-  "status": "CREATED",
-  "first_seen": "2026-11-03T16:14:16+00:00",
-  "last_seen": "2026-12-10T10:22:39+00:00"
- },
- "92657": {
-  "id": "92657",
-  "title": "Lokal mieszkalny nr 27 położonego przy ul. Ząbkowskiej 18 znajdującego sie w Zasobach Spółdzielni Mieszkaniowej \"Anemon\"",
-  "url": "https://licytacje.komornik.pl/licytacje/92657",
-  "price": 981750.0,
-  "estimate": 1309000.0,
-  "date": "2026-12-14T10:30:00+01:00",
-  "end": "2026-12-14T23:59:00+01:00",
-  "address": "ul. Ząbkowska 18/27, 03-735 Warszawa",
-  "city": "Warszawa",
-  "province": "mazowieckie",
-  "category": "mieszkanie",
-  "electronic": false,
-  "share": false,
-  "status": "CREATED",
-  "first_seen": "2026-11-04T19:43:36+00:00",
-  "last_seen": "2026-12-13T23:45:43+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "92904": {
   "id": "92904",
@@ -195,7 +159,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-09T20:42:46+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "93145": {
   "id": "93145",
@@ -213,7 +177,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-10T12:37:25+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "93277": {
   "id": "93277",
@@ -231,7 +195,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-12T09:49:04+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "93573": {
   "id": "93573",
@@ -249,7 +213,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-13T17:43:59+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94121": {
   "id": "94121",
@@ -267,7 +231,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-18T17:14:07+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94051": {
   "id": "94051",
@@ -285,7 +249,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-18T17:14:07+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94738": {
   "id": "94738",
@@ -303,7 +267,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-24T17:40:56+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94717": {
   "id": "94717",
@@ -321,7 +285,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-24T17:40:56+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94710": {
   "id": "94710",
@@ -339,7 +303,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-24T17:40:56+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94676": {
   "id": "94676",
@@ -357,7 +321,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-24T17:40:56+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94797": {
   "id": "94797",
@@ -375,7 +339,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-11-25T14:19:06+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94796": {
   "id": "94796",
@@ -393,7 +357,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-11-25T14:19:06+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "95009": {
   "id": "95009",
@@ -411,7 +375,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-27T04:14:05+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "94989": {
   "id": "94989",
@@ -465,7 +429,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-30T21:28:38+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "95364": {
   "id": "95364",
@@ -483,7 +447,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-30T21:28:38+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "95363": {
   "id": "95363",
@@ -501,7 +465,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-11-30T21:28:38+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "95788": {
   "id": "95788",
@@ -537,7 +501,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-12-03T15:02:38+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "96047": {
   "id": "96047",
@@ -555,7 +519,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-12-04T19:02:04+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "96265": {
   "id": "96265",
@@ -573,7 +537,7 @@
   "share": true,
   "status": "CREATED",
   "first_seen": "2026-12-08T18:19:56+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "96632": {
   "id": "96632",
@@ -591,7 +555,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "96611": {
   "id": "96611",
@@ -609,7 +573,7 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
  },
  "96689": {
   "id": "96689",
@@ -627,6 +591,24 @@
   "share": false,
   "status": "CREATED",
   "first_seen": "2026-12-11T23:25:44+00:00",
-  "last_seen": "2026-12-14T13:59:37+00:00"
+  "last_seen": "2026-12-15T11:25:20+00:00"
+ },
+ "96950": {
+  "id": "96950",
+  "title": "Lokal mieszkalny stanowiący odrębną nieruchomość położony 02-495 Warszawa, ul. Dzieci Warszawy 11H/29",
+  "url": "https://licytacje.komornik.pl/licytacje/96950",
+  "price": 466666.67,
+  "estimate": 700000.0,
+  "date": "2027-01-13T10:00:00+01:00",
+  "end": "2027-01-20T10:00:00+01:00",
+  "address": "ul. Dzieci Warszawy 11H/29, 02-495 Warszawa",
+  "city": "Warszawa",
+  "province": "mazowieckie",
+  "category": "mieszkanie",
+  "electronic": true,
+  "share": false,
+  "status": "CREATED",
+  "first_seen": "2026-12-15T11:25:20+00:00",
+  "last_seen": "2026-12-15T11:25:20+00:00"
  }
 }
