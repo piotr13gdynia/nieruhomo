@@ -1,27 +1,27 @@
 {
- "run_at": "2026-12-16T17:12:00+00:00",
+ "run_at": "2026-12-17T00:02:00+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 12,
+   "matched": 9,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 0,
-   "matched": 0,
-   "error": "Nie znaleziono ogłoszeń na stronie. Portal mógł zablokować zapytanie albo zmienić wygląd strony.",
+   "found": 50,
+   "matched": 10,
+   "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
    "found": 36,
-   "matched": 12,
+   "matched": 11,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 37,
-   "matched": 10,
+   "matched": 12,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,9 +62,9 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 0,
+   "found": 50,
    "matched": 0,
-   "error": "Nie znaleziono ogłoszeń na stronie. Portal mógł zablokować zapytanie albo zmienić wygląd strony.",
+   "error": null,
    "search": "Rynek (do median)",
    "market_only": true
   },
@@ -81,72 +81,69 @@
    "source": "komornik",
    "search": "Licytacje komornicze",
    "url": "https://licytacje.komornik.pl/wyszukiwarka-licytacji",
-   "found": 324,
+   "found": 325,
    "matched": 31,
    "error": null
   }
  ],
- "new": 26,
- "drops": 1,
+ "new": 17,
+ "drops": 3,
  "new_keys": [
-  "otodom:68743061",
-  "otodom:68743031",
-  "otodom:68742769",
-  "otodom:68742753",
-  "otodom:68742745",
-  "otodom:68742375",
-  "otodom:68742259",
-  "otodom:68742236",
-  "otodom:68742008",
-  "otodom:68741719",
-  "otodom:68741710",
-  "otodom:68741592",
-  "gratka:50043677",
-  "gratka:50043668",
-  "gratka:50043522",
-  "gratka:50043413",
-  "gratka:50042959",
-  "gratka:50042571",
-  "gratka:50042259",
-  "gratka:50042012",
-  "morizon:mzn2048561095",
-  "morizon:mzn2048561087",
-  "morizon:mzn2048561065",
-  "otodom:68742649",
-  "otodom:68741847",
-  "otodom:68740534"
+  "otodom:68743546",
+  "otodom:68743346",
+  "otodom:68743291",
+  "otodom:68743285",
+  "otodom:68743269",
+  "otodom:68743266",
+  "otodom:68743264",
+  "otodom:68743207",
+  "otodom:68743144",
+  "olx:1119352694",
+  "olx:1119339719",
+  "olx:1119331113",
+  "olx:1112446337",
+  "gratka:50044068",
+  "gratka:50043743",
+  "morizon:mzn2048561377",
+  "morizon:mzn2048561117"
  ],
  "drop_events": [
   {
-   "key": "morizon:mzn2048377375",
-   "old": 764000.0,
-   "new": 755000.0
+   "key": "olx:1098526518",
+   "old": 649000.0,
+   "new": 619000.0
+  },
+  {
+   "key": "morizon:mzn2047919863",
+   "old": 799000.0,
+   "new": 783944.0
+  },
+  {
+   "key": "morizon:mzn2048543094",
+   "old": 727000.0,
+   "new": 726000.0
   }
  ],
  "new_deals": [
-  "otodom:68743061",
-  "otodom:68743031",
-  "otodom:68742753",
-  "otodom:68742259",
-  "otodom:68742236",
-  "otodom:68742008",
-  "otodom:68741710",
-  "gratka:50043677",
-  "gratka:50043522",
-  "gratka:50042959",
-  "gratka:50042571",
-  "gratka:50042012",
-  "morizon:mzn2048561095",
-  "morizon:mzn2048561065",
-  "otodom:68742649",
-  "otodom:68740534"
+  "otodom:68743546",
+  "otodom:68743346",
+  "otodom:68743285",
+  "otodom:68743269",
+  "otodom:68743266",
+  "otodom:68743207",
+  "olx:1119352694",
+  "olx:1119331113",
+  "gratka:50044068",
+  "gratka:50043743",
+  "morizon:mzn2048561377",
+  "morizon:mzn2048561117"
  ],
  "details": {
   "checked": 10,
   "errors": 0
  },
  "groups_rated": 98,
- "market_size": 21073,
+ "market_size": 21191,
  "requests": 19,
  "notifications": {}
 }
