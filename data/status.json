@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-17T23:37:20+00:00",
+ "run_at": "2026-12-18T05:18:23+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 4,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 19,
+   "found": 52,
+   "matched": 17,
    "error": null,
    "search": "Mieszkania"
   },
@@ -86,23 +86,24 @@
    "error": null
   }
  ],
- "new": 3,
- "drops": 1,
+ "new": 7,
+ "drops": 0,
  "new_keys": [
-  "otodom:68746660",
-  "otodom:68746648",
-  "otodom:68746642"
+  "otodom:68746691",
+  "otodom:68746692",
+  "otodom:68746689",
+  "otodom:68746683",
+  "otodom:68746682",
+  "otodom:68746678",
+  "otodom:68746675"
  ],
- "drop_events": [
-  {
-   "key": "olx:1091226878",
-   "old": 589000.0,
-   "new": 569000.0
-  }
- ],
+ "drop_events": [],
  "new_deals": [
-  "otodom:68746648",
-  "otodom:68746642"
+  "otodom:68746691",
+  "otodom:68746692",
+  "otodom:68746683",
+  "otodom:68746678",
+  "otodom:68746675"
  ],
  "details": {
   "checked": 10,
