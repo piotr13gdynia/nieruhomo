@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-18T18:52:21+00:00",
+ "run_at": "2026-12-18T23:41:49+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
-   "found": 35,
+   "found": 36,
    "matched": 10,
    "error": null,
    "search": "Mieszkania"
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 48,
-   "matched": 16,
+   "found": 49,
+   "matched": 15,
    "error": null,
    "search": "Mieszkania"
   },
@@ -21,16 +21,16 @@
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
    "found": 37,
-   "matched": 10,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
-   "found": 0,
-   "matched": 0,
-   "error": "Portal nie odpowiedział w ciągu 40 sekund.",
+   "found": 37,
+   "matched": 8,
+   "error": null,
    "search": "Mieszkania"
   },
   {
@@ -71,9 +71,9 @@
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/",
-   "found": 0,
+   "found": 37,
    "matched": 0,
-   "error": "Błąd po stronie portalu (HTTP 520).",
+   "error": null,
    "search": "Rynek (do median)",
    "market_only": true
   },
@@ -86,39 +86,46 @@
    "error": null
   }
  ],
- "new": 13,
+ "new": 20,
  "drops": 0,
  "new_keys": [
-  "otodom:68748736",
-  "otodom:68748655",
-  "otodom:68748556",
-  "otodom:68748412",
-  "otodom:68748408",
-  "otodom:68748376",
-  "otodom:68748370",
-  "otodom:68748102",
-  "otodom:68748016",
-  "olx:1119766901",
-  "olx:1119761223",
-  "olx:1119747311",
-  "olx:1119738746"
+  "otodom:68749017",
+  "otodom:68748902",
+  "olx:1119808355",
+  "gratka:50054753",
+  "gratka:50054773",
+  "gratka:50054375",
+  "gratka:50054367",
+  "gratka:50054166",
+  "gratka:50054147",
+  "gratka:50054143",
+  "gratka:50054140",
+  "gratka:50054074",
+  "gratka:50053983",
+  "gratka:50053853",
+  "gratka:50053827",
+  "gratka:50053593",
+  "morizon:mzn2048569762",
+  "morizon:mzn2048569725",
+  "morizon:mzn2048471258",
+  "morizon:mzn2048344501"
  ],
  "drop_events": [],
  "new_deals": [
-  "otodom:68748556",
-  "otodom:68748408",
-  "otodom:68748376",
-  "otodom:68748370",
-  "olx:1119766901",
-  "olx:1119747311",
-  "olx:1119738746"
+  "gratka:50054375",
+  "gratka:50054166",
+  "gratka:50054147",
+  "gratka:50054143",
+  "gratka:50053983",
+  "gratka:50053853",
+  "gratka:50053593"
  ],
  "details": {
-  "checked": 9,
-  "errors": 1
+  "checked": 10,
+  "errors": 0
  },
- "groups_rated": 99,
- "market_size": 20079,
+ "groups_rated": 97,
+ "market_size": 20115,
  "requests": 19,
  "notifications": {}
 }
