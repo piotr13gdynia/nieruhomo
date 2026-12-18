@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-18T12:41:10+00:00",
+ "run_at": "2026-12-18T18:52:21+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 35,
-   "matched": 13,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 11,
+   "found": 48,
+   "matched": 16,
    "error": null,
    "search": "Mieszkania"
   },
@@ -28,9 +28,9 @@
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
-   "found": 37,
-   "matched": 17,
-   "error": null,
+   "found": 0,
+   "matched": 0,
+   "error": "Portal nie odpowiedział w ciągu 40 sekund.",
    "search": "Mieszkania"
   },
   {
@@ -44,7 +44,7 @@
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?by=LATEST&direction=DESC",
-   "found": 34,
+   "found": 36,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -71,9 +71,9 @@
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/",
-   "found": 37,
+   "found": 0,
    "matched": 0,
-   "error": null,
+   "error": "Błąd po stronie portalu (HTTP 520).",
    "search": "Rynek (do median)",
    "market_only": true
   },
@@ -81,94 +81,44 @@
    "source": "komornik",
    "search": "Licytacje komornicze",
    "url": "https://licytacje.komornik.pl/wyszukiwarka-licytacji",
-   "found": 327,
-   "matched": 32,
+   "found": 329,
+   "matched": 34,
    "error": null
   }
  ],
- "new": 21,
- "drops": 7,
+ "new": 13,
+ "drops": 0,
  "new_keys": [
-  "otodom:68747870",
-  "otodom:68747710",
-  "otodom:68747536",
-  "otodom:68747389",
-  "otodom:68747360",
-  "otodom:68747301",
-  "otodom:68747206",
-  "otodom:68747113",
-  "otodom:68746936",
-  "otodom:68746935",
-  "olx:1119711104",
-  "olx:1119696529",
-  "olx:1119692754",
-  "olx:1119679174",
-  "morizon:mzn2048387456",
-  "morizon:mzn2045503155",
-  "morizon:mzn2048541769",
-  "morizon:mzn2048528374",
-  "morizon:mzn2048398679",
-  "morizon:mzn2048390979",
-  "morizon:mzn2048556417"
+  "otodom:68748736",
+  "otodom:68748655",
+  "otodom:68748556",
+  "otodom:68748412",
+  "otodom:68748408",
+  "otodom:68748376",
+  "otodom:68748370",
+  "otodom:68748102",
+  "otodom:68748016",
+  "olx:1119766901",
+  "olx:1119761223",
+  "olx:1119747311",
+  "olx:1119738746"
  ],
- "drop_events": [
-  {
-   "key": "olx:1098382403",
-   "old": 599000.0,
-   "new": 569000.0
-  },
-  {
-   "key": "morizon:mzn2048069439",
-   "old": 799000.0,
-   "new": 779940.0
-  },
-  {
-   "key": "morizon:mzn2047984689",
-   "old": 599000.0,
-   "new": 569000.0
-  },
-  {
-   "key": "morizon:mzn2047448937",
-   "old": 795000.0,
-   "new": 699000.0
-  },
-  {
-   "key": "morizon:mzn2048223005",
-   "old": 790000.0,
-   "new": 720000.0
-  },
-  {
-   "key": "morizon:mzn2047024456",
-   "old": 630000.0,
-   "new": 599000.0
-  },
-  {
-   "key": "morizon:mzn2048298141",
-   "old": 669000.0,
-   "new": 639000.0
-  }
- ],
+ "drop_events": [],
  "new_deals": [
-  "otodom:68747710",
-  "otodom:68747389",
-  "otodom:68747206",
-  "otodom:68747113",
-  "otodom:68746936",
-  "otodom:68746935",
-  "olx:1119692754",
-  "olx:1119679174",
-  "morizon:mzn2048387456",
-  "morizon:mzn2048541769",
-  "morizon:mzn2048528374",
-  "morizon:mzn2048398679",
-  "morizon:mzn2048390979"
+  "otodom:68748556",
+  "otodom:68748408",
+  "otodom:68748376",
+  "otodom:68748370",
+  "olx:1119766901",
+  "olx:1119747311",
+  "olx:1119738746"
  ],
  "details": {
-  "checked": 10,
-  "errors": 0
+  "checked": 9,
+  "errors": 1
  },
- "groups_rated": 100,
- "market_size": 21101,
+ "groups_rated": 99,
+ "market_size": 20079,
  "requests": 19,
  "notifications": {}
 }

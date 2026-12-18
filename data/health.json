@@ -1,32 +1,32 @@
 {
  "otodom": {
-  "last_ok": "2026-12-18T12:41:10+00:00",
-  "last_run": "2026-12-18T12:41:10+00:00",
-  "last_found": 141,
+  "last_ok": "2026-12-18T18:52:21+00:00",
+  "last_run": "2026-12-18T18:52:21+00:00",
+  "last_found": 143,
   "last_error": null
  },
  "olx": {
-  "last_ok": "2026-12-18T12:41:10+00:00",
-  "last_run": "2026-12-18T12:41:10+00:00",
-  "last_found": 102,
+  "last_ok": "2026-12-18T18:52:21+00:00",
+  "last_run": "2026-12-18T18:52:21+00:00",
+  "last_found": 99,
   "last_error": null
  },
  "gratka": {
-  "last_ok": "2026-12-18T12:41:10+00:00",
-  "last_run": "2026-12-18T12:41:10+00:00",
+  "last_ok": "2026-12-18T18:52:21+00:00",
+  "last_run": "2026-12-18T18:52:21+00:00",
   "last_found": 37,
   "last_error": null
  },
  "morizon": {
   "last_ok": "2026-12-18T12:41:10+00:00",
-  "last_run": "2026-12-18T12:41:10+00:00",
-  "last_found": 74,
-  "last_error": null
+  "last_run": "2026-12-18T18:52:21+00:00",
+  "last_found": 0,
+  "last_error": "Portal nie odpowiedział w ciągu 40 sekund."
  },
  "komornik": {
-  "last_ok": "2026-12-18T12:41:10+00:00",
-  "last_run": "2026-12-18T12:41:10+00:00",
-  "last_found": 327,
+  "last_ok": "2026-12-18T18:52:21+00:00",
+  "last_run": "2026-12-18T18:52:21+00:00",
+  "last_found": 329,
   "last_error": null
  }
 }
