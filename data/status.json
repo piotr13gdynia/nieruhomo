@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T23:41:49+00:00",
+ "run_at": "2026-12-19T05:07:43+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 49,
-   "matched": 15,
+   "found": 50,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 37,
-   "matched": 8,
+   "matched": 9,
    "error": null,
    "search": "Mieszkania"
   },
@@ -86,46 +86,23 @@
    "error": null
   }
  ],
- "new": 20,
+ "new": 3,
  "drops": 0,
  "new_keys": [
-  "otodom:68749017",
-  "otodom:68748902",
-  "olx:1119808355",
-  "gratka:50054753",
-  "gratka:50054773",
-  "gratka:50054375",
-  "gratka:50054367",
-  "gratka:50054166",
-  "gratka:50054147",
-  "gratka:50054143",
-  "gratka:50054140",
-  "gratka:50054074",
-  "gratka:50053983",
-  "gratka:50053853",
-  "gratka:50053827",
-  "gratka:50053593",
-  "morizon:mzn2048569762",
-  "morizon:mzn2048569725",
-  "morizon:mzn2048471258",
-  "morizon:mzn2048344501"
+  "gratka:50054792",
+  "morizon:mzn2048160222",
+  "morizon:mzn2048573279"
  ],
  "drop_events": [],
  "new_deals": [
-  "gratka:50054375",
-  "gratka:50054166",
-  "gratka:50054147",
-  "gratka:50054143",
-  "gratka:50053983",
-  "gratka:50053853",
-  "gratka:50053593"
+  "morizon:mzn2048160222"
  ],
  "details": {
   "checked": 10,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 20115,
+ "market_size": 19968,
  "requests": 19,
  "notifications": {}
 }
