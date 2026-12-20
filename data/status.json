@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T00:55:10+00:00",
+ "run_at": "2026-12-20T08:06:43+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 12,
+   "found": 50,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
@@ -21,7 +21,7 @@
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
    "found": 36,
-   "matched": 12,
+   "matched": 11,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 51,
+   "found": 50,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -81,28 +81,26 @@
    "source": "komornik",
    "search": "Licytacje komornicze",
    "url": "https://licytacje.komornik.pl/wyszukiwarka-licytacji",
-   "found": 329,
+   "found": 326,
    "matched": 34,
    "error": null
   }
  ],
- "new": 0,
- "drops": 1,
- "new_keys": [],
- "drop_events": [
-  {
-   "key": "morizon:mzn2048399908",
-   "old": 629000.0,
-   "new": 625000.0
-  }
+ "new": 1,
+ "drops": 0,
+ "new_keys": [
+  "olx:1106358374"
  ],
- "new_deals": [],
+ "drop_events": [],
+ "new_deals": [
+  "olx:1106358374"
+ ],
  "details": {
   "checked": 0,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 19738,
+ "market_size": 19563,
  "requests": 9,
  "notifications": {}
 }
