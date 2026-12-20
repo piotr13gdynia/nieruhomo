@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T21:15:03+00:00",
+ "run_at": "2026-12-20T00:55:10+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,7 +12,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 49,
+   "found": 51,
    "matched": 12,
    "error": null,
    "search": "Mieszkania"
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 37,
-   "matched": 9,
+   "matched": 11,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 49,
+   "found": 51,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -86,29 +86,23 @@
    "error": null
   }
  ],
- "new": 8,
- "drops": 0,
- "new_keys": [
-  "otodom:68749855",
-  "otodom:68749772",
-  "olx:1078226385",
-  "olx:1119988974",
-  "olx:1110743961",
-  "olx:1119971904",
-  "morizon:mzn2048248013",
-  "morizon:mzn2047877667"
+ "new": 0,
+ "drops": 1,
+ "new_keys": [],
+ "drop_events": [
+  {
+   "key": "morizon:mzn2048399908",
+   "old": 629000.0,
+   "new": 625000.0
+  }
  ],
- "drop_events": [],
- "new_deals": [
-  "olx:1078226385",
-  "morizon:mzn2048248013"
- ],
+ "new_deals": [],
  "details": {
-  "checked": 9,
+  "checked": 0,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 19843,
- "requests": 18,
+ "market_size": 19738,
+ "requests": 9,
  "notifications": {}
 }
