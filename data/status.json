@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-20T08:06:43+00:00",
+ "run_at": "2026-12-20T14:30:55+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 9,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 50,
-   "matched": 13,
+   "found": 47,
+   "matched": 17,
    "error": null,
    "search": "Mieszkania"
   },
@@ -37,7 +37,7 @@
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/dom/mazowieckie/warszawa/warszawa/warszawa?priceMax=1500000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 24,
+   "matched": 23,
    "error": null,
    "search": "Domy"
   },
@@ -81,26 +81,44 @@
    "source": "komornik",
    "search": "Licytacje komornicze",
    "url": "https://licytacje.komornik.pl/wyszukiwarka-licytacji",
-   "found": 326,
-   "matched": 34,
+   "found": 325,
+   "matched": 33,
    "error": null
   }
  ],
- "new": 1,
- "drops": 0,
+ "new": 13,
+ "drops": 1,
  "new_keys": [
-  "olx:1106358374"
+  "otodom:68750170",
+  "otodom:68750082",
+  "otodom:68750051",
+  "otodom:68750005",
+  "otodom:68749992",
+  "otodom:68749990",
+  "olx:1120057143",
+  "olx:1120051386",
+  "olx:1120042126",
+  "olx:1120037474",
+  "olx:1120026475",
+  "gratka:50062601",
+  "morizon:mzn2048577029"
  ],
- "drop_events": [],
+ "drop_events": [
+  {
+   "key": "olx:1098780503",
+   "old": 799000.0,
+   "new": 770000.0
+  }
+ ],
  "new_deals": [
-  "olx:1106358374"
+  "olx:1120051386"
  ],
  "details": {
-  "checked": 0,
+  "checked": 8,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 19563,
- "requests": 9,
+ "market_size": 19531,
+ "requests": 17,
  "notifications": {}
 }
