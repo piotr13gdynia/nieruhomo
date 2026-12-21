@@ -18,7 +18,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-10-18T22:59:54+00:00",
-  "last_seen": "2026-12-20T08:06:43+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-10-18T22:59:54+00:00",
@@ -531,10 +531,10 @@
   "build_year": 1991,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.085,
+  "median_ppm": 15121.95,
+  "deviation": -0.0854,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048223146": {
@@ -1155,40 +1155,6 @@
   "group_size": 18,
   "deal": true
  },
- "otodom:68499650": {
-  "native_id": "68499650",
-  "url": "https://www.otodom.pl/pl/oferta/dom-blizniak-120-m-duza-dzialka-wawer-ID4DpT4",
-  "title": "Dom bliźniak | 120 m² | duża działka Wawer",
-  "price": 1300000.0,
-  "area": 120.0,
-  "rooms": 5,
-  "city": "Warszawa",
-  "district": "Wawer",
-  "subdistrict": "Aleksandrów",
-  "location": "Aleksandrów, Wawer, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inl5ZmtyN3ViajEzNzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Fmp9VNl_In8EMV2iXHaMXUUkyarPSXr2Yag13uo8XvY/image;s=655x491;q=80",
-  "kind": "dom",
-  "floor": null,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Domy",
-  "first_seen": "2026-10-18T22:59:54+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-18T22:59:54+00:00",
-    "price": 1300000.0
-   }
-  ],
-  "build_year": 1990,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 12268.45,
-  "deviation": -0.117,
-  "group": "dom, Wawer, Warszawa, 100+ m²",
-  "group_size": 168,
-  "deal": true
- },
  "olx:1064168917": {
   "native_id": "1064168917",
   "url": "https://www.olx.pl/d/oferta/bez-prowizji-2-pokoje-53-8-m-mehoffera-ochrona-balkon-CID3-ID1a18VN.html",
@@ -1255,10 +1221,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0262,
+  "median_ppm": 15121.95,
+  "deviation": 0.0257,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1103641459": {
@@ -1951,10 +1917,10 @@
     "price": 650000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.085,
+  "median_ppm": 15121.95,
+  "deviation": -0.0854,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1105934590": {
@@ -2558,10 +2524,10 @@
    }
   ],
   "deal_since": "2026-10-20T17:01:53+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1169,
+  "median_ppm": 15121.95,
+  "deviation": -0.1174,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1103022396": {
@@ -3161,10 +3127,10 @@
   "build_year": 1959,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2609,
+  "median_ppm": 19002.63,
+  "deviation": -0.2616,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49365127": {
@@ -3403,7 +3369,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-10-21T13:47:09+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-10-21T13:47:09+00:00",
@@ -3565,10 +3531,10 @@
   "build_year": 1978,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2634,
+  "median_ppm": 19002.63,
+  "deviation": -0.2642,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2047024271": {
@@ -3643,202 +3609,6 @@
   "group_size": 476,
   "deal": true
  },
- "otodom:68552583": {
-  "native_id": "68552583",
-  "url": "https://www.otodom.pl/pl/oferta/ciche-sloneczne-intymne-obok-lazienek-krolewskich-ID4DDEP",
-  "title": "Ciche, Słoneczne, Intymne obok Łazienek Królewskich",
-  "price": 800000.0,
-  "area": 47.5,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Mokotów",
-  "subdistrict": "Sielce",
-  "location": "ul. Sielecka, Sielce, Mokotów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ims3aGY4NGZjdXppMjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mwEk6ao3cEmoGZokx6TbF3JsYwary9bdZW1Eowm-RmY/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 7,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 800000.0
-   }
-  ],
-  "median_ppm": 18729.26,
-  "deviation": -0.1008,
-  "group": "mieszkanie, Mokotów, Warszawa, 35-50 m²",
-  "group_size": 516,
-  "deal": true
- },
- "otodom:68552580": {
-  "native_id": "68552580",
-  "url": "https://www.otodom.pl/pl/oferta/dwustronne-mieszkanie-z-balkonem-ID4DDEM",
-  "title": "Dwustronne mieszkanie z balkonem",
-  "price": 790000.0,
-  "area": 53.0,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Ursynów",
-  "subdistrict": "Ursynów Północny",
-  "location": "Edwarda Dembowskiego, Ursynów Północny, Ursynów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InExaHBsaTg2dHRzeTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.G9TblKvw4Io2bIPDkHN3pcttzCgzyzkrHH8EKqUGspM/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 3,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 790000.0
-   }
-  ],
-  "floors_total": 4,
-  "build_year": 1980,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 16900.0,
-  "deviation": -0.118,
-  "group": "mieszkanie, Ursynów, Warszawa, 50-70 m²",
-  "group_size": 219,
-  "deal": true
- },
- "otodom:68552203": {
-  "native_id": "68552203",
-  "url": "https://www.otodom.pl/pl/oferta/3-pokoje-kameralne-osiedle-warszawa-brodno-ID4DDyH",
-  "title": "3 pokoje | Kameralne osiedle | Warszawa, Bródno",
-  "price": 728000.0,
-  "area": 54.2,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Targówek",
-  "subdistrict": "Bródno",
-  "location": "ul. Palestyńska, Bródno, Targówek, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJ0MnE5Y3E3aGJobi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.fJGGHnKIXOdLbqY-ZtO3GajQkc4qSAUtMSsUMWua_F4/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 3,
-  "advertiser": null,
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 728000.0
-   }
-  ],
-  "median_ppm": 13950.0,
-  "deviation": -0.0372,
-  "group": "mieszkanie, Targówek, Warszawa, 50-70 m²",
-  "group_size": 157,
-  "deal": false
- },
- "otodom:68552125": {
-  "native_id": "68552125",
-  "url": "https://www.otodom.pl/pl/oferta/sparklesjasne-dwustronnesparkles2balkonysparklespetla-bus-z-pol-metrosparkles-ID4DDxr",
-  "title": "✨Jasne dwustronne✨️2balkony✨Pętla Bus z poł Metro✨",
-  "price": 745380.0,
-  "area": 64.72,
-  "rooms": 4,
-  "city": "Warszawa",
-  "district": "Białołęka",
-  "subdistrict": "Kobiałka",
-  "location": "Kobiałka, Białołęka, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNmcHZ3and2Z3cyazMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Hmn9Aoz5xxUNsIDSmPIpw27gelyOAhXohkw3v3HT5Dw/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 2,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 745380.0
-   }
-  ],
-  "deal_since": "2026-10-21T18:37:55+00:00",
-  "floors_total": 2,
-  "build_year": 2026,
-  "market": "pierwotny",
-  "details_checked": true,
-  "median_ppm": 13300.16,
-  "deviation": -0.1341,
-  "group": "mieszkanie, Białołęka, Warszawa, 50-70 m²",
-  "group_size": 476,
-  "deal": true
- },
- "otodom:68552002": {
-  "native_id": "68552002",
-  "url": "https://www.otodom.pl/pl/oferta/najtansze-3-pokoje-na-ursusie-hala-garazowa-blisko-skm-niedzwiadek-ID4DDws",
-  "title": "Najtańsze 3 pokoje na Ursusie + Hala Garażowa blisko SKM Niedźwiadek",
-  "price": 742436.0,
-  "area": 49.5,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Ursus",
-  "subdistrict": "Niedźwiadek",
-  "location": "ul. Mariana Krawczyka, Niedźwiadek, Ursus, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZscWN1ZXN4Z2xzcTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HsrksFs1IPatsXvW4GqJXi97FEY77Isz888KYbj0OnY/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 2,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 742436.0
-   }
-  ],
-  "median_ppm": 15900.0,
-  "deviation": -0.0567,
-  "group": "mieszkanie, Ursus, Warszawa, 35-50 m²",
-  "group_size": 211,
-  "deal": false
- },
- "olx:1106556933": {
-  "native_id": "1106556933",
-  "url": "https://www.olx.pl/d/oferta/ciche-sloneczne-intymne-obok-lazienek-krolewskich-CID3-ID1cT00t.html",
-  "title": "Ciche, Słoneczne, Intymne obok Łazienek Królewskich",
-  "price": 800000.0,
-  "area": 47.5,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Mokotów",
-  "location": "Mokotów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/yjw0rvvogqoa-PL/image;s=516x361",
-  "floor": 7,
-  "market": "wtórny",
-  "advertiser": "biuro",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 800000.0
-   }
-  ],
-  "median_ppm": 18729.26,
-  "deviation": -0.1008,
-  "group": "mieszkanie, Mokotów, Warszawa, 35-50 m²",
-  "group_size": 516,
-  "deal": true
- },
  "olx:1084249139": {
   "native_id": "1084249139",
   "url": "https://www.olx.pl/d/oferta/mieszkanie-do-odbiorubudynki-energooszczedne-promocja-CID3-ID1bnoJl.html",
@@ -3872,103 +3642,6 @@
   "group_size": 476,
   "deal": true
  },
- "olx:1044881749": {
-  "native_id": "1044881749",
-  "url": "https://www.olx.pl/d/oferta/syndyk-sprzeda-mieszkanie-z-widokiem-na-kanal-zeranski-CID3-ID18Idtr.html",
-  "title": "Syndyk sprzeda mieszkanie z widokiem na kanał Żerański",
-  "price": 649850.0,
-  "area": 50.9,
-  "rooms": 2,
-  "city": "Warszawa",
-  "district": "Białołęka",
-  "location": "Białołęka, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/oxp9ovdar6mn3-PL/image;s=516x361",
-  "floor": 0,
-  "market": "wtórny",
-  "advertiser": "prywatny",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 649850.0
-   }
-  ],
-  "median_ppm": 13300.16,
-  "deviation": -0.0401,
-  "group": "mieszkanie, Białołęka, Warszawa, 50-70 m²",
-  "group_size": 476,
-  "deal": false
- },
- "olx:1106525360": {
-  "native_id": "1106525360",
-  "url": "https://www.olx.pl/d/oferta/3-pokoje-kameralne-osiedle-warszawa-brodno-CID3-ID1cSRNe.html",
-  "title": "3 pokoje | Kameralne osiedle | Warszawa, Bródno",
-  "price": 728000.0,
-  "area": 54.2,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Targówek",
-  "location": "Targówek, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/yhg9cw74k8th3-PL/image;s=516x361",
-  "floor": 3,
-  "market": "wtórny",
-  "advertiser": "biuro",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 728000.0
-   }
-  ],
-  "median_ppm": 13950.0,
-  "deviation": -0.0372,
-  "group": "mieszkanie, Targówek, Warszawa, 50-70 m²",
-  "group_size": 157,
-  "deal": false
- },
- "olx:1102159358": {
-  "native_id": "1102159358",
-  "url": "https://www.olx.pl/d/oferta/praga-poludnie-grochow-ul-szklanych-domow-55-m-3-pokoje-balkon-CID3-ID1cAxZQ.html",
-  "title": "Praga Południe - Grochów ul. Szklanych Domów ⭐55 m² / 3 pokoje+ balkon",
-  "price": 750000.0,
-  "area": 55.0,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Praga-Południe",
-  "location": "Praga-Południe, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d1glzj7ywv4l2-PL/image;s=516x361",
-  "floor": 1,
-  "market": "wtórny",
-  "advertiser": "biuro",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 750000.0
-   }
-  ],
-  "deal_since": "2026-10-21T18:37:55+00:00",
-  "median_ppm": 15950.12,
-  "deviation": -0.1451,
-  "group": "mieszkanie, Praga-Południe, Warszawa, 50-70 m²",
-  "group_size": 280,
-  "deal": true
- },
  "olx:1106513498": {
   "native_id": "1106513498",
   "url": "https://www.olx.pl/d/oferta/do-wlasnej-aranzacji-garaz-garderoba-henrykow-CID3-ID1cSOHU.html",
@@ -4000,39 +3673,6 @@
   "group": "mieszkanie, Białołęka, Warszawa, 35-50 m²",
   "group_size": 516,
   "deal": false
- },
- "olx:1106508438": {
-  "native_id": "1106508438",
-  "url": "https://www.olx.pl/d/oferta/jasne-dwustronne-55-2-m-mozliwe-3-pokoje-CID3-ID1cSNoi.html",
-  "title": "Jasne, dwustronne 55,2 m² | Możliwe 3 pokoje",
-  "price": 719000.0,
-  "area": 55.2,
-  "rooms": 2,
-  "city": "Warszawa",
-  "district": "Włochy",
-  "location": "Włochy, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/st1v0wd3em9s1-PL/image;s=516x361",
-  "floor": 1,
-  "market": "wtórny",
-  "advertiser": "biuro",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T18:37:55+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T18:37:55+00:00",
-    "price": 719000.0
-   }
-  ],
-  "deal_since": "2026-10-21T18:37:55+00:00",
-  "median_ppm": 16234.2,
-  "deviation": -0.1977,
-  "group": "mieszkanie, Włochy, Warszawa, 50-70 m²",
-  "group_size": 180,
-  "deal": true
  },
  "gratka:49367461": {
   "native_id": "49367461",
@@ -4204,185 +3844,6 @@
   "group_size": 281,
   "deal": true
  },
- "otodom:68553102": {
-  "native_id": "68553102",
-  "url": "https://www.otodom.pl/pl/oferta/idealne-pod-inwestycje-3-pok-kuchnia-metro-piwnica-balkon-ID4DDNc",
-  "title": "Idealne pod inwestycję 3 pok+kuchnia, METRO piwnica balkon",
-  "price": 539000.0,
-  "area": 45.0,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Bemowo",
-  "subdistrict": "Jelonki Południowe",
-  "location": "Sternicza 129, Jelonki Południowe, Bemowo, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNvNTRleTQ0aHBpdTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.lRN1YchBajstXfu7Kbv7INXS7EhVBicWW0aprugfN7Y/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 10,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 539000.0
-   }
-  ],
-  "deal_since": "2026-10-21T23:18:02+00:00",
-  "floors_total": 10,
-  "build_year": 1977,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 17903.45,
-  "deviation": -0.331,
-  "group": "mieszkanie, Bemowo, Warszawa, 35-50 m²",
-  "group_size": 139,
-  "deal": true
- },
- "otodom:68553052": {
-  "native_id": "68553052",
-  "url": "https://www.otodom.pl/pl/oferta/sprzedaz-2pokoje-50m-z-balkonem-mokotow-ID4DDMo",
-  "title": "Sprzedaż-2pokoje/50m² z balkonem/Mokotów",
-  "price": 629000.0,
-  "area": 50.9,
-  "rooms": 2,
-  "city": "Warszawa",
-  "district": "Mokotów",
-  "subdistrict": "Czerniaków",
-  "location": "Ludwika Idzikowskiego, Czerniaków, Mokotów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjE3ZzR6NmFzamYwaDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.J9mwyCSoHFHEcKIg1WYOTe_-JKZiJ78srmUdfjODdPw/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 4,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 629000.0
-   }
-  ],
-  "deal_since": "2026-10-21T23:18:02+00:00",
-  "floors_total": 4,
-  "build_year": 1992,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.349,
-  "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
-  "deal": true
- },
- "otodom:68553008": {
-  "native_id": "68553008",
-  "url": "https://www.otodom.pl/pl/oferta/rozkladowe-dwa-pokoje-w-idealnej-lokalizacji-ID4DDLG",
-  "title": "Rozkładowe dwa pokoje w idealnej lokalizacji",
-  "price": 645000.0,
-  "area": 45.0,
-  "rooms": 2,
-  "city": "Warszawa",
-  "district": "Mokotów",
-  "subdistrict": "Czerniaków",
-  "location": "Czerniakowska 22, Czerniaków, Mokotów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijd2ZGlycmJyNjFpcTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SD-1RjoqE5VDa4O8CiAuqZCZrQd6v_wp1OVhzCi01FU/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 5,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 645000.0
-   }
-  ],
-  "deal_since": "2026-10-21T23:18:02+00:00",
-  "floors_total": 10,
-  "build_year": 1970,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 18729.26,
-  "deviation": -0.2347,
-  "group": "mieszkanie, Mokotów, Warszawa, 35-50 m²",
-  "group_size": 516,
-  "deal": true
- },
- "otodom:68552975": {
-  "native_id": "68552975",
-  "url": "https://www.otodom.pl/pl/oferta/3-pokoje-56-3m2-bielany-metro-mlociny-ID4DDL9",
-  "title": "3 pokoje, 56,3m2, Bielany, Metro Młociny",
-  "price": 745000.0,
-  "area": 56.3,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Bielany",
-  "subdistrict": "Wrzeciono",
-  "location": "Wrzeciono, Bielany, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imh1bWJ6dmloOXpqdC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.jYbjGgQdnRtYR3i14TZpPLa9PgG9A2dTQyGbypqso-o/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 5,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 745000.0
-   }
-  ],
-  "floors_total": 10,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 14567.12,
-  "deviation": -0.0916,
-  "group": "mieszkanie, Bielany, Warszawa, 50-70 m²",
-  "group_size": 163,
-  "deal": false
- },
- "otodom:68552954": {
-  "native_id": "68552954",
-  "url": "https://www.otodom.pl/pl/oferta/sprzedam-mieszkanie-do-remontu-3-pok-56-7-m2-w-wa-sadyba-konstancinska-ID4DDKO",
-  "title": "Sprzedam mieszkanie do remontu 3-pok-56,7 m2-W-wa-Sadyba-Konstancińska",
-  "price": 680000.0,
-  "area": 56.7,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Mokotów",
-  "subdistrict": "Sadyba",
-  "location": "Sadyba, Mokotów, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhpZmRwZDcwc2JuNDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-E3tNlDF7Ll5xbOML8qEnPDvDVMjDLFJgfWoi_7H_BQ/image;s=655x491;q=80",
-  "kind": "mieszkanie",
-  "floor": 10,
-  "advertiser": "biuro",
-  "source": "otodom",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 680000.0
-   }
-  ],
-  "deal_since": "2026-10-21T23:18:02+00:00",
-  "floors_total": 10,
-  "build_year": 1970,
-  "market": "wtórny",
-  "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3682,
-  "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
-  "deal": true,
-  "suspicious": true
- },
  "olx:1104649501": {
   "native_id": "1104649501",
   "url": "https://www.olx.pl/d/oferta/atrakcyjne-dwupokojowe-mieszkanie-z-widokiem-na-panorame-miasta-CID3-ID1cKZNr.html",
@@ -4451,71 +3912,6 @@
   "group": "mieszkanie, Włochy, Warszawa, 50-70 m²",
   "group_size": 180,
   "deal": true
- },
- "olx:1106638987": {
-  "native_id": "1106638987",
-  "url": "https://www.olx.pl/d/oferta/mieszkanie-przy-ulicy-obroncow-helu-1-CID3-ID1cTllW.html",
-  "title": "Mieszkanie przy ulicy Obrońców Helu 1",
-  "price": 595000.0,
-  "area": 50.68,
-  "rooms": 2,
-  "city": "Warszawa",
-  "district": "Ursus",
-  "location": "Ursus, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6hb18fk1mlb43-PL/image;s=516x361",
-  "floor": 1,
-  "market": "wtórny",
-  "advertiser": "prywatny",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 595000.0
-   }
-  ],
-  "deal_since": "2026-10-21T23:18:02+00:00",
-  "median_ppm": 14583.33,
-  "deviation": -0.1949,
-  "group": "mieszkanie, Ursus, Warszawa, 50-70 m²",
-  "group_size": 281,
-  "deal": true
- },
- "olx:1089766589": {
-  "native_id": "1089766589",
-  "url": "https://www.olx.pl/d/oferta/3-pokojowe-mieszkanie-z-balkonem-i-2-miejscami-postojowymi-bialoleka-CID3-ID1bKy4t.html",
-  "title": "3-pokojowe mieszkanie z balkonem i 2 miejscami postojowymi - Białołęka",
-  "price": 699900.0,
-  "area": 53.7,
-  "rooms": 3,
-  "city": "Warszawa",
-  "district": "Białołęka",
-  "location": "Białołęka, Warszawa",
-  "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7vn75hfonvh32-PL/image;s=516x361",
-  "floor": 1,
-  "market": "wtórny",
-  "advertiser": "prywatny",
-  "details_checked": true,
-  "kind": "mieszkanie",
-  "source": "olx",
-  "search": "Mieszkania",
-  "first_seen": "2026-10-21T23:18:02+00:00",
-  "last_seen": "2026-10-22T04:41:52+00:00",
-  "price_history": [
-   {
-    "date": "2026-10-21T23:18:02+00:00",
-    "price": 699900.0
-   }
-  ],
-  "median_ppm": 13300.16,
-  "deviation": -0.02,
-  "group": "mieszkanie, Białołęka, Warszawa, 50-70 m²",
-  "group_size": 476,
-  "deal": false
  },
  "olx:1106616667": {
   "native_id": "1106616667",
@@ -4677,10 +4073,10 @@
   "build_year": 1974,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2906,
+  "median_ppm": 19002.63,
+  "deviation": -0.2913,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68554813": {
@@ -5195,10 +4591,10 @@
    }
   ],
   "deal_since": "2026-10-22T11:49:45+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2381,
+  "median_ppm": 19002.63,
+  "deviation": -0.2389,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49377151": {
@@ -7964,10 +7360,10 @@
   "deal_since": "2026-10-22T21:34:19+00:00",
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1272,
+  "median_ppm": 15121.95,
+  "deviation": -0.1277,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1105360947": {
@@ -8209,10 +7605,10 @@
   "build_year": 2000,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.1304,
+  "median_ppm": 17734.69,
+  "deviation": -0.1297,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1088188472": {
@@ -8828,10 +8224,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1618,
+  "median_ppm": 15121.95,
+  "deviation": -0.1623,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49380479": {
@@ -9033,10 +8429,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1618,
+  "median_ppm": 15121.95,
+  "deviation": -0.1623,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048253502": {
@@ -9311,10 +8707,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0551,
+  "median_ppm": 15121.95,
+  "deviation": -0.0555,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68558711": {
@@ -11710,10 +11106,10 @@
    }
   ],
   "deal_since": "2026-10-23T18:19:55+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1579,
+  "median_ppm": 15121.95,
+  "deviation": -0.1584,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1107195161": {
@@ -11775,10 +11171,10 @@
    }
   ],
   "deal_since": "2026-10-23T18:19:55+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1384,
+  "median_ppm": 15121.95,
+  "deviation": -0.1389,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49390015": {
@@ -12963,10 +12359,10 @@
    }
   ],
   "deal_since": "2026-10-24T10:56:54+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.2664,
+  "median_ppm": 17734.69,
+  "deviation": -0.2658,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1099871897": {
@@ -13384,10 +12780,10 @@
   "build_year": 1968,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68561488": {
@@ -13488,10 +12884,10 @@
   "build_year": 1979,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.1146,
+  "median_ppm": 15121.95,
+  "deviation": 0.1141,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68562056": {
@@ -13558,10 +12954,10 @@
   "floors_total": 10,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.1084,
+  "median_ppm": 15121.95,
+  "deviation": 0.1078,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68561957": {
@@ -13763,10 +13159,10 @@
     "price": 779000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.1084,
+  "median_ppm": 15121.95,
+  "deviation": 0.1078,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1107346454": {
@@ -15349,10 +14745,10 @@
   "build_year": 1956,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2148,
+  "median_ppm": 19002.63,
+  "deviation": -0.2156,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68563887": {
@@ -15384,10 +14780,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048219042": {
@@ -15556,10 +14952,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1042569261": {
@@ -15822,10 +15218,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2722,
+  "median_ppm": 19002.63,
+  "deviation": -0.273,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68566433": {
@@ -16661,10 +16057,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49415531": {
@@ -16945,10 +16341,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68566431": {
@@ -17344,10 +16740,10 @@
   "build_year": 1974,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.3539,
+  "median_ppm": 17734.69,
+  "deviation": -0.3534,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true,
   "suspicious": true
  },
@@ -17453,10 +16849,10 @@
   "build_year": 1980,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1603,
+  "median_ppm": 15121.95,
+  "deviation": -0.1608,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68567402": {
@@ -17613,10 +17009,10 @@
    }
   ],
   "deal_since": "2026-10-26T19:56:28+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.3539,
+  "median_ppm": 17734.69,
+  "deviation": -0.3534,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true,
   "suspicious": true
  },
@@ -17679,10 +17075,10 @@
    }
   ],
   "deal_since": "2026-10-26T19:56:28+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2631,
+  "median_ppm": 19002.63,
+  "deviation": -0.2638,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1107797254": {
@@ -18002,10 +17398,10 @@
   "build_year": 2026,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0855,
+  "median_ppm": 15121.95,
+  "deviation": -0.086,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048271214": {
@@ -18038,10 +17434,10 @@
   "build_year": 2026,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1252,
+  "median_ppm": 15121.95,
+  "deviation": -0.1257,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048271190": {
@@ -18202,10 +17598,10 @@
     "price": 731085.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0292,
+  "median_ppm": 15121.95,
+  "deviation": 0.0286,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68568806": {
@@ -18448,10 +17844,10 @@
   "build_year": 2026,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0855,
+  "median_ppm": 15121.95,
+  "deviation": -0.086,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49419679": {
@@ -18484,10 +17880,10 @@
   "build_year": 2026,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1252,
+  "median_ppm": 15121.95,
+  "deviation": -0.1257,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49419653": {
@@ -18714,10 +18110,10 @@
   "build_year": 1964,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3313,
+  "median_ppm": 19002.63,
+  "deviation": -0.3319,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68570006": {
@@ -19119,10 +18515,10 @@
    }
   ],
   "deal_since": "2026-10-27T12:08:49+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.4123,
+  "median_ppm": 19002.63,
+  "deviation": -0.4129,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -19942,10 +19338,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1605,
+  "median_ppm": 15121.95,
+  "deviation": -0.1609,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68572008": {
@@ -22227,10 +21623,10 @@
    }
   ],
   "deal_since": "2026-10-28T16:37:27+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.1556,
+  "median_ppm": 17734.69,
+  "deviation": -0.1549,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49439913": {
@@ -22466,10 +21862,10 @@
   "build_year": 1968,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49438005": {
@@ -22568,10 +21964,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2047876209": {
@@ -22771,10 +22167,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2937,
+  "median_ppm": 19002.63,
+  "deviation": -0.2944,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68576752": {
@@ -22993,10 +22389,10 @@
   "build_year": 1987,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.1731,
+  "median_ppm": 19002.63,
+  "deviation": -0.1739,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68576212": {
@@ -23506,10 +22902,10 @@
    }
   ],
   "deal_since": "2026-10-28T22:33:34+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.1731,
+  "median_ppm": 19002.63,
+  "deviation": -0.1739,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1108309466": {
@@ -23705,10 +23101,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2498,
+  "median_ppm": 19002.63,
+  "deviation": -0.2505,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49441175": {
@@ -23777,10 +23173,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2937,
+  "median_ppm": 19002.63,
+  "deviation": -0.2944,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49441125": {
@@ -23849,10 +23245,10 @@
   "build_year": 1974,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.345,
+  "median_ppm": 19002.63,
+  "deviation": -0.3457,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49440587": {
@@ -24086,10 +23482,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2498,
+  "median_ppm": 19002.63,
+  "deviation": -0.2505,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048280592": {
@@ -24158,10 +23554,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2937,
+  "median_ppm": 19002.63,
+  "deviation": -0.2944,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048280576": {
@@ -24230,10 +23626,10 @@
   "build_year": 1974,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.345,
+  "median_ppm": 19002.63,
+  "deviation": -0.3457,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048270410": {
@@ -24766,10 +24162,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2498,
+  "median_ppm": 19002.63,
+  "deviation": -0.2505,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68578858": {
@@ -24873,10 +24269,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68578633": {
@@ -25354,10 +24750,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49465177": {
@@ -25566,10 +24962,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048297315": {
@@ -26636,10 +26032,10 @@
   "build_year": 1971,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0589,
+  "median_ppm": 15121.95,
+  "deviation": -0.0594,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49467073": {
@@ -26905,7 +26301,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-10-29T19:37:29+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-10-29T19:37:29+00:00",
@@ -27023,10 +26419,10 @@
   "build_year": 1971,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0589,
+  "median_ppm": 15121.95,
+  "deviation": -0.0594,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048297904": {
@@ -28012,10 +27408,10 @@
   "build_year": 1971,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0589,
+  "median_ppm": 15121.95,
+  "deviation": -0.0594,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048053626": {
@@ -28368,10 +27764,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2442,
+  "median_ppm": 19002.63,
+  "deviation": -0.2449,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68584118": {
@@ -28476,10 +27872,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2015,
+  "median_ppm": 15121.95,
+  "deviation": -0.2019,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68583945": {
@@ -29031,10 +28427,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2442,
+  "median_ppm": 19002.63,
+  "deviation": -0.2449,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49480963": {
@@ -29103,10 +28499,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2015,
+  "median_ppm": 15121.95,
+  "deviation": -0.2019,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49480525": {
@@ -29317,10 +28713,10 @@
   "build_year": 1961,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.1666,
+  "median_ppm": 17734.69,
+  "deviation": -0.1659,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "morizon:mzn2048302890": {
@@ -29420,10 +28816,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2442,
+  "median_ppm": 19002.63,
+  "deviation": -0.2449,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048302799": {
@@ -29492,10 +28888,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2015,
+  "median_ppm": 15121.95,
+  "deviation": -0.2019,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048065390": {
@@ -29958,10 +29354,10 @@
   "build_year": 1974,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.291,
+  "median_ppm": 19002.63,
+  "deviation": -0.2917,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68583994": {
@@ -30164,10 +29560,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.02,
+  "median_ppm": 15121.95,
+  "deviation": 0.0195,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68584914": {
@@ -30332,10 +29728,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0395,
+  "median_ppm": 15121.95,
+  "deviation": 0.039,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1077082652": {
@@ -30829,10 +30225,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.02,
+  "median_ppm": 15121.95,
+  "deviation": 0.0195,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048306155": {
@@ -30864,10 +30260,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.02,
+  "median_ppm": 15121.95,
+  "deviation": 0.0195,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68585543": {
@@ -31041,10 +30437,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0551,
+  "median_ppm": 15121.95,
+  "deviation": -0.0555,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1109100466": {
@@ -31073,10 +30469,10 @@
     "price": 650000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.085,
+  "median_ppm": 15121.95,
+  "deviation": -0.0854,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49492711": {
@@ -32708,10 +32104,10 @@
    }
   ],
   "deal_since": "2026-11-01T23:34:33+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.2172,
+  "median_ppm": 17734.69,
+  "deviation": -0.2165,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49499587": {
@@ -32983,10 +32379,10 @@
     "price": 785419.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.0467,
+  "median_ppm": 17734.69,
+  "deviation": -0.0459,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "gratka:49502165": {
@@ -33430,10 +32826,10 @@
     "price": 785419.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.0467,
+  "median_ppm": 17734.69,
+  "deviation": -0.0459,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "morizon:mzn2048311422": {
@@ -33602,10 +32998,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3043,
+  "median_ppm": 19002.63,
+  "deviation": -0.305,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49506923": {
@@ -33638,10 +33034,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1602,
+  "median_ppm": 15121.95,
+  "deviation": -0.1606,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048314055": {
@@ -33674,10 +33070,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3043,
+  "median_ppm": 19002.63,
+  "deviation": -0.305,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048314039": {
@@ -33710,10 +33106,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1602,
+  "median_ppm": 15121.95,
+  "deviation": -0.1606,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68592034": {
@@ -33972,10 +33368,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2146,
+  "median_ppm": 15121.95,
+  "deviation": -0.215,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68590946": {
@@ -34297,7 +33693,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-11-02T15:47:40+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-02T15:47:40+00:00",
@@ -34340,10 +33736,10 @@
     "price": 740000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0239,
+  "median_ppm": 15121.95,
+  "deviation": 0.0233,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1109339161": {
@@ -34779,10 +34175,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2146,
+  "median_ppm": 15121.95,
+  "deviation": -0.215,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49517807": {
@@ -34887,10 +34283,10 @@
   "build_year": 1964,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3313,
+  "median_ppm": 19002.63,
+  "deviation": -0.3319,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49516475": {
@@ -35754,10 +35150,10 @@
    }
   ],
   "deal_since": "2026-11-02T23:29:10+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.2146,
+  "median_ppm": 15121.95,
+  "deviation": -0.215,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1101193836": {
@@ -35787,10 +35183,10 @@
    }
   ],
   "deal_since": "2026-11-02T23:29:10+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.3082,
+  "median_ppm": 17734.69,
+  "deviation": -0.3076,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1084222236": {
@@ -36944,10 +36340,10 @@
     "price": 650000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0731,
+  "median_ppm": 15121.95,
+  "deviation": -0.0736,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1109600589": {
@@ -37045,10 +36441,10 @@
   "build_year": 1984,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2664,
+  "median_ppm": 17734.69,
+  "deviation": -0.2658,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49531623": {
@@ -37469,10 +36865,10 @@
   "build_year": 1984,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2664,
+  "median_ppm": 17734.69,
+  "deviation": -0.2658,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "morizon:mzn2048328110": {
@@ -37852,10 +37248,10 @@
   "build_year": 1971,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2484,
+  "median_ppm": 19002.63,
+  "deviation": -0.2492,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68597351": {
@@ -38784,10 +38180,10 @@
   "build_year": 1968,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68599395": {
@@ -38879,10 +38275,10 @@
     "price": 759000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0484,
+  "median_ppm": 15121.95,
+  "deviation": 0.0478,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1109840279": {
@@ -38912,10 +38308,10 @@
    }
   ],
   "deal_since": "2026-11-04T12:06:35+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.1758,
+  "median_ppm": 19002.63,
+  "deviation": -0.1766,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1084031074": {
@@ -39310,10 +38706,10 @@
   "build_year": 1987,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.1758,
+  "median_ppm": 19002.63,
+  "deviation": -0.1766,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49543191": {
@@ -39706,10 +39102,10 @@
   "build_year": 1967,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0304,
+  "median_ppm": 15121.95,
+  "deviation": -0.0309,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68601935": {
@@ -40624,10 +40020,10 @@
   "build_year": 1967,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0304,
+  "median_ppm": 15121.95,
+  "deviation": -0.0309,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49548829": {
@@ -40967,10 +40363,10 @@
   "build_year": 1967,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0304,
+  "median_ppm": 15121.95,
+  "deviation": -0.0309,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048334735": {
@@ -41414,10 +40810,10 @@
   "deal_since": "2026-11-05T09:27:59+00:00",
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1733,
+  "median_ppm": 15121.95,
+  "deviation": -0.1737,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68602995": {
@@ -41613,10 +41009,10 @@
    }
   ],
   "deal_since": "2026-11-05T09:27:59+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1733,
+  "median_ppm": 15121.95,
+  "deviation": -0.1737,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1110011136": {
@@ -42766,10 +42162,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1205,
+  "median_ppm": 15121.95,
+  "deviation": -0.121,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68604963": {
@@ -42955,10 +42351,10 @@
    }
   ],
   "deal_since": "2026-11-05T18:00:19+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1205,
+  "median_ppm": 15121.95,
+  "deviation": -0.121,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1103039103": {
@@ -44482,10 +43878,10 @@
    }
   ],
   "deal_since": "2026-11-06T15:54:47+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.1666,
+  "median_ppm": 17734.69,
+  "deviation": -0.1659,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1110284690": {
@@ -44548,10 +43944,10 @@
    }
   ],
   "deal_since": "2026-11-06T15:54:47+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2442,
+  "median_ppm": 19002.63,
+  "deviation": -0.2449,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1110277424": {
@@ -44802,7 +44198,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-11-06T15:54:47+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-06T15:54:47+00:00",
@@ -45631,10 +45027,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3043,
+  "median_ppm": 19002.63,
+  "deviation": -0.305,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68609774": {
@@ -45895,10 +45291,10 @@
    }
   ],
   "deal_since": "2026-11-06T21:29:00+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2475,
+  "median_ppm": 19002.63,
+  "deviation": -0.2482,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1110369908": {
@@ -47271,10 +46667,10 @@
   "build_year": 1978,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0836,
+  "median_ppm": 15121.95,
+  "deviation": -0.0841,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68611372": {
@@ -47597,10 +46993,10 @@
     "price": 720000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0136,
+  "median_ppm": 15121.95,
+  "deviation": 0.013,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49592469": {
@@ -49556,10 +48952,10 @@
   "build_year": 1954,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.1313,
+  "median_ppm": 17734.69,
+  "deviation": -0.1306,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "otodom:68612614": {
@@ -50020,10 +49416,10 @@
   "build_year": 1954,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.0758,
+  "median_ppm": 17734.69,
+  "deviation": -0.075,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "morizon:mzn2048357440": {
@@ -50199,10 +49595,10 @@
   "build_year": 1954,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.0758,
+  "median_ppm": 17734.69,
+  "deviation": -0.075,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "otodom:68613569": {
@@ -50702,7 +50098,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-11-09T01:43:11+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-09T01:43:11+00:00",
@@ -51364,10 +50760,10 @@
   "build_year": 1985,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.4123,
+  "median_ppm": 19002.63,
+  "deviation": -0.4129,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -51652,10 +51048,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.206,
+  "median_ppm": 15121.95,
+  "deviation": -0.2065,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68617451": {
@@ -51857,10 +51253,10 @@
   "build_year": 1953,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2648,
+  "median_ppm": 19002.63,
+  "deviation": -0.2655,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68616959": {
@@ -52124,10 +51520,10 @@
    }
   ],
   "deal_since": "2026-11-09T20:42:46+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.2433,
+  "median_ppm": 15121.95,
+  "deviation": -0.2436,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1110931980": {
@@ -52190,10 +51586,10 @@
    }
   ],
   "deal_since": "2026-11-09T20:42:46+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2648,
+  "median_ppm": 19002.63,
+  "deviation": -0.2655,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1110922484": {
@@ -52288,10 +51684,10 @@
    }
   ],
   "deal_since": "2026-11-09T20:42:46+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1193,
+  "median_ppm": 15121.95,
+  "deviation": -0.1197,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1102625399": {
@@ -52465,10 +51861,10 @@
   "build_year": 1954,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2648,
+  "median_ppm": 19002.63,
+  "deviation": -0.2655,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49608539": {
@@ -52705,10 +52101,10 @@
   "build_year": 1954,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2648,
+  "median_ppm": 19002.63,
+  "deviation": -0.2655,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2047501014": {
@@ -52987,10 +52383,10 @@
   "build_year": 1977,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1733,
+  "median_ppm": 15121.95,
+  "deviation": -0.1737,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048360572": {
@@ -53066,10 +52462,10 @@
   "build_year": 1977,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1733,
+  "median_ppm": 15121.95,
+  "deviation": -0.1737,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68619914": {
@@ -53190,10 +52586,10 @@
     "price": 710000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68619708": {
@@ -53252,10 +52648,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.044,
+  "median_ppm": 15121.95,
+  "deviation": 0.0435,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68619550": {
@@ -53319,10 +52715,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2228,
+  "median_ppm": 15121.95,
+  "deviation": -0.2232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68618845": {
@@ -53936,10 +53332,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.044,
+  "median_ppm": 15121.95,
+  "deviation": 0.0435,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49645949": {
@@ -54007,10 +53403,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3673,
+  "median_ppm": 19002.63,
+  "deviation": -0.3679,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -54107,10 +53503,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.044,
+  "median_ppm": 15121.95,
+  "deviation": 0.0435,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048256547": {
@@ -54321,10 +53717,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1944,
+  "median_ppm": 15121.95,
+  "deviation": -0.1948,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2047871782": {
@@ -55693,10 +55089,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1167,
+  "median_ppm": 15121.95,
+  "deviation": -0.1171,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49648177": {
@@ -56903,10 +56299,10 @@
     "price": 730000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0387,
+  "median_ppm": 15121.95,
+  "deviation": 0.0382,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68622806": {
@@ -57036,10 +56432,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2258,
+  "median_ppm": 15121.95,
+  "deviation": -0.2261,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1111520458": {
@@ -58507,10 +57903,10 @@
   "floors_total": 4,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.292,
+  "median_ppm": 15121.95,
+  "deviation": -0.2924,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68627473": {
@@ -58926,10 +58322,10 @@
    }
   ],
   "deal_since": "2026-11-12T18:18:35+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.292,
+  "median_ppm": 15121.95,
+  "deviation": -0.2924,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1111743458": {
@@ -60289,10 +59685,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68627805": {
@@ -60623,10 +60019,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49671105": {
@@ -60730,10 +60126,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2457,
+  "median_ppm": 15121.95,
+  "deviation": -0.2461,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048387964": {
@@ -61174,10 +60570,10 @@
     "price": 730000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0387,
+  "median_ppm": 15121.95,
+  "deviation": 0.0382,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1111826947": {
@@ -61536,10 +60932,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.0136,
+  "median_ppm": 15121.95,
+  "deviation": 0.013,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68632378": {
@@ -61572,10 +60968,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1099,
+  "median_ppm": 15121.95,
+  "deviation": -0.1104,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68632327": {
@@ -61703,10 +61099,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0544,
+  "median_ppm": 15121.95,
+  "deviation": -0.0549,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68632061": {
@@ -62318,10 +61714,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.0136,
+  "median_ppm": 15121.95,
+  "deviation": 0.013,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49681969": {
@@ -62354,10 +61750,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1099,
+  "median_ppm": 15121.95,
+  "deviation": -0.1104,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49681983": {
@@ -62490,10 +61886,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3204,
+  "median_ppm": 19002.63,
+  "deviation": -0.3211,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49680649": {
@@ -62807,10 +62203,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.0136,
+  "median_ppm": 15121.95,
+  "deviation": 0.013,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048392306": {
@@ -62843,10 +62239,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1099,
+  "median_ppm": 15121.95,
+  "deviation": -0.1104,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048392313": {
@@ -63191,10 +62587,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2684,
+  "median_ppm": 19002.63,
+  "deviation": -0.2691,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68632841": {
@@ -63397,10 +62793,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2684,
+  "median_ppm": 19002.63,
+  "deviation": -0.2691,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49682085": {
@@ -63501,10 +62897,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2684,
+  "median_ppm": 19002.63,
+  "deviation": -0.2691,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048392354": {
@@ -63605,10 +63001,10 @@
     "price": 720000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0136,
+  "median_ppm": 15121.95,
+  "deviation": 0.013,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49688109": {
@@ -65203,10 +64599,10 @@
    }
   ],
   "deal_since": "2026-11-15T01:53:32+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.4536,
+  "median_ppm": 19002.63,
+  "deviation": -0.4542,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -65606,10 +65002,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0234,
+  "median_ppm": 15121.95,
+  "deviation": -0.0239,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68635248": {
@@ -65816,10 +65212,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68635132": {
@@ -65918,10 +65314,10 @@
    }
   ],
   "deal_since": "2026-11-15T17:07:59+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2294,
+  "median_ppm": 19002.63,
+  "deviation": -0.2301,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1112304483": {
@@ -66015,10 +65411,10 @@
     "price": 679000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0234,
+  "median_ppm": 15121.95,
+  "deviation": -0.0239,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1112252780": {
@@ -66084,10 +65480,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49695097": {
@@ -66191,10 +65587,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2157,
+  "median_ppm": 15121.95,
+  "deviation": -0.2161,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048395064": {
@@ -66524,10 +65920,10 @@
     "price": 639000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0908,
+  "median_ppm": 15121.95,
+  "deviation": -0.0913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68636770": {
@@ -66925,10 +66321,10 @@
    }
   ],
   "deal_since": "2026-11-16T18:31:01+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1054,
+  "median_ppm": 15121.95,
+  "deviation": -0.1059,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68639905": {
@@ -67178,7 +66574,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-11-16T18:31:01+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-16T18:31:01+00:00",
@@ -67251,10 +66647,10 @@
    }
   ],
   "deal_since": "2026-11-16T18:31:01+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1054,
+  "median_ppm": 15121.95,
+  "deviation": -0.1059,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1102458895": {
@@ -67356,10 +66752,10 @@
     "price": 670000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0568,
+  "median_ppm": 15121.95,
+  "deviation": -0.0573,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1112480441": {
@@ -67389,10 +66785,10 @@
    }
   ],
   "deal_since": "2026-11-16T18:31:01+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.3204,
+  "median_ppm": 19002.63,
+  "deviation": -0.3211,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49707081": {
@@ -67425,10 +66821,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2294,
+  "median_ppm": 19002.63,
+  "deviation": -0.2301,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49706965": {
@@ -67672,10 +67068,10 @@
    }
   ],
   "deal_since": "2026-11-16T18:31:01+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1085,
+  "median_ppm": 15121.95,
+  "deviation": -0.109,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49705513": {
@@ -67914,10 +67310,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2294,
+  "median_ppm": 19002.63,
+  "deviation": -0.2301,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048390141": {
@@ -68558,10 +67954,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0262,
+  "median_ppm": 15121.95,
+  "deviation": 0.0257,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1098526518": {
@@ -69138,10 +68534,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2779,
+  "median_ppm": 19002.63,
+  "deviation": -0.2786,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68643483": {
@@ -70906,10 +70302,10 @@
     "price": 720000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.1304,
+  "median_ppm": 17734.69,
+  "deviation": -0.1297,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "otodom:68645413": {
@@ -70942,10 +70338,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2771,
+  "median_ppm": 15121.95,
+  "deviation": -0.2775,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68645346": {
@@ -71138,10 +70534,10 @@
    }
   ],
   "deal_since": "2026-11-17T22:20:59+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.2771,
+  "median_ppm": 15121.95,
+  "deviation": -0.2775,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1112827071": {
@@ -71739,10 +71135,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3714,
+  "median_ppm": 19002.63,
+  "deviation": -0.372,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -71843,10 +71239,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2264,
+  "median_ppm": 19002.63,
+  "deviation": -0.2271,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68646234": {
@@ -72013,10 +71409,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2264,
+  "median_ppm": 19002.63,
+  "deviation": -0.2271,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048407600": {
@@ -72049,10 +71445,10 @@
   "build_year": 1960,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2264,
+  "median_ppm": 19002.63,
+  "deviation": -0.2271,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68649710": {
@@ -75719,10 +75115,10 @@
    }
   ],
   "deal_since": "2026-11-20T03:12:02+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.3368,
+  "median_ppm": 19002.63,
+  "deviation": -0.3375,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49741697": {
@@ -76286,7 +75682,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-11-20T12:52:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-20T12:52:49+00:00",
@@ -76329,10 +75725,10 @@
   "build_year": 1981,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1921,
+  "median_ppm": 15121.95,
+  "deviation": -0.1925,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49748765": {
@@ -76533,10 +75929,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2868,
+  "median_ppm": 17734.69,
+  "deviation": -0.2862,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "otodom:68658747": {
@@ -76569,10 +75965,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1909,
+  "median_ppm": 15121.95,
+  "deviation": -0.1913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68658718": {
@@ -76636,10 +76032,10 @@
     "price": 798000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.076,
+  "median_ppm": 17734.69,
+  "deviation": -0.0753,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "olx:1113759122": {
@@ -76701,10 +76097,10 @@
    }
   ],
   "deal_since": "2026-11-20T21:48:44+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.2868,
+  "median_ppm": 17734.69,
+  "deviation": -0.2862,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1113749934": {
@@ -76798,10 +76194,10 @@
    }
   ],
   "deal_since": "2026-11-20T21:48:44+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1909,
+  "median_ppm": 15121.95,
+  "deviation": -0.1913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1113701906": {
@@ -76962,10 +76358,10 @@
    }
   ],
   "deal_since": "2026-11-20T21:48:44+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.297,
+  "median_ppm": 19002.63,
+  "deviation": -0.2977,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1113683698": {
@@ -77415,10 +76811,10 @@
     "price": 679000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0234,
+  "median_ppm": 15121.95,
+  "deviation": -0.0239,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49752777": {
@@ -78639,10 +78035,10 @@
     "price": 788000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.1236,
+  "median_ppm": 15121.95,
+  "deviation": 0.1231,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68659261": {
@@ -78772,10 +78168,10 @@
     "price": 788000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.1236,
+  "median_ppm": 15121.95,
+  "deviation": 0.1231,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1091226878": {
@@ -78797,7 +78193,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-11-21T12:36:56+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-21T12:36:56+00:00",
@@ -79416,10 +78812,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1418,
+  "median_ppm": 15121.95,
+  "deviation": -0.1423,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68660157": {
@@ -79952,10 +79348,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1418,
+  "median_ppm": 15121.95,
+  "deviation": -0.1423,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49770975": {
@@ -80293,10 +79689,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1418,
+  "median_ppm": 15121.95,
+  "deviation": -0.1423,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2046265885": {
@@ -80597,10 +79993,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0544,
+  "median_ppm": 15121.95,
+  "deviation": -0.0549,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68660804": {
@@ -80920,10 +80316,10 @@
   "build_year": 1967,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0795,
+  "median_ppm": 15121.95,
+  "deviation": -0.0799,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048428630": {
@@ -80955,10 +80351,10 @@
   "build_year": 1967,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0795,
+  "median_ppm": 15121.95,
+  "deviation": -0.0799,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68661712": {
@@ -81220,10 +80616,10 @@
   "floors_total": 3,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0737,
+  "median_ppm": 15121.95,
+  "deviation": -0.0742,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68661058": {
@@ -81543,10 +80939,10 @@
   ],
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0737,
+  "median_ppm": 15121.95,
+  "deviation": -0.0742,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048206912": {
@@ -81649,10 +81045,10 @@
   ],
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0737,
+  "median_ppm": 15121.95,
+  "deviation": -0.0742,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048386220": {
@@ -81755,10 +81151,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3546,
+  "median_ppm": 19002.63,
+  "deviation": -0.3552,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -82655,10 +82051,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2966,
+  "median_ppm": 19002.63,
+  "deviation": -0.2973,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68666404": {
@@ -83083,10 +82479,10 @@
    }
   ],
   "deal_since": "2026-11-23T20:12:05+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2653,
+  "median_ppm": 19002.63,
+  "deviation": -0.266,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49788769": {
@@ -83119,10 +82515,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2966,
+  "median_ppm": 19002.63,
+  "deviation": -0.2973,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49788535": {
@@ -83530,10 +82926,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2966,
+  "median_ppm": 19002.63,
+  "deviation": -0.2973,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048434319": {
@@ -83634,10 +83030,10 @@
   "build_year": 1977,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2653,
+  "median_ppm": 19002.63,
+  "deviation": -0.266,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68665153": {
@@ -84638,10 +84034,10 @@
    }
   ],
   "deal_since": "2026-11-24T17:40:56+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1114427210": {
@@ -85100,10 +84496,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:49795495": {
@@ -85276,10 +84672,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3546,
+  "median_ppm": 19002.63,
+  "deviation": -0.3552,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true,
   "suspicious": true
  },
@@ -86017,10 +85413,10 @@
   "build_year": 1977,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2653,
+  "median_ppm": 19002.63,
+  "deviation": -0.266,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048438562": {
@@ -86114,7 +85510,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-11-25T02:25:15+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-25T02:25:15+00:00",
@@ -86429,10 +85825,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1944,
+  "median_ppm": 15121.95,
+  "deviation": -0.1948,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68673229": {
@@ -86558,10 +85954,10 @@
     "price": 780000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.1146,
+  "median_ppm": 15121.95,
+  "deviation": 0.1141,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1114636022": {
@@ -86956,10 +86352,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1944,
+  "median_ppm": 15121.95,
+  "deviation": -0.1948,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048445355": {
@@ -87279,10 +86675,10 @@
     "price": 790000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.0428,
+  "median_ppm": 17734.69,
+  "deviation": -0.042,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "otodom:68675031": {
@@ -87341,10 +86737,10 @@
     "price": 680000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0427,
+  "median_ppm": 15121.95,
+  "deviation": -0.0432,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68674731": {
@@ -88025,10 +87421,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1944,
+  "median_ppm": 15121.95,
+  "deviation": -0.1948,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048446511": {
@@ -88860,10 +88256,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3153,
+  "median_ppm": 19002.63,
+  "deviation": -0.316,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68678805": {
@@ -89743,10 +89139,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2508,
+  "median_ppm": 17734.69,
+  "deviation": -0.2502,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49822681": {
@@ -89843,10 +89239,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3043,
+  "median_ppm": 19002.63,
+  "deviation": -0.305,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49821671": {
@@ -90290,10 +89686,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2508,
+  "median_ppm": 17734.69,
+  "deviation": -0.2502,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "morizon:mzn2048451084": {
@@ -90699,10 +90095,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0908,
+  "median_ppm": 15121.95,
+  "deviation": -0.0913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68681565": {
@@ -90872,10 +90268,10 @@
   "floors_total": 4,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2043,
+  "median_ppm": 19002.63,
+  "deviation": -0.2051,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68681091": {
@@ -91194,10 +90590,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49833231": {
@@ -91229,10 +90625,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0908,
+  "median_ppm": 15121.95,
+  "deviation": -0.0913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49833125": {
@@ -91360,10 +90756,10 @@
     "price": 790000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0889,
+  "median_ppm": 15121.95,
+  "deviation": 0.0884,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048450839": {
@@ -91499,10 +90895,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0908,
+  "median_ppm": 15121.95,
+  "deviation": -0.0913,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048456689": {
@@ -91559,7 +90955,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-11-27T13:53:16+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-11-27T13:53:16+00:00",
@@ -92145,10 +91541,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0427,
+  "median_ppm": 15121.95,
+  "deviation": -0.0432,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048458025": {
@@ -92666,10 +92062,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2539,
+  "median_ppm": 19002.63,
+  "deviation": -0.2546,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68684293": {
@@ -93196,10 +92592,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2208,
+  "median_ppm": 17734.69,
+  "deviation": -0.2202,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "otodom:68684403": {
@@ -93265,10 +92661,10 @@
    }
   ],
   "deal_since": "2026-11-28T23:39:19+00:00",
-  "median_ppm": 17749.29,
-  "deviation": -0.2208,
+  "median_ppm": 17734.69,
+  "deviation": -0.2202,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1115467620": {
@@ -94347,10 +93743,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2146,
+  "median_ppm": 15121.95,
+  "deviation": -0.215,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048462195": {
@@ -94796,10 +94192,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68686756": {
@@ -94831,10 +94227,10 @@
   "build_year": 2026,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0551,
+  "median_ppm": 15121.95,
+  "deviation": -0.0555,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1115725023": {
@@ -94900,10 +94296,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048399684": {
@@ -94972,10 +94368,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68690291": {
@@ -95391,10 +94787,10 @@
    }
   ],
   "deal_since": "2026-11-30T21:28:38+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2416,
+  "median_ppm": 19002.63,
+  "deviation": -0.2424,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1115828691": {
@@ -95494,10 +94890,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2208,
+  "median_ppm": 17734.69,
+  "deviation": -0.2202,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49858953": {
@@ -95769,10 +95165,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 17749.29,
-  "deviation": -0.2208,
+  "median_ppm": 17734.69,
+  "deviation": -0.2202,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "morizon:mzn2048465907": {
@@ -96225,7 +95621,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-01T10:53:57+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-01T10:53:57+00:00",
@@ -96431,10 +95827,10 @@
   "deal_since": "2026-12-01T10:53:57+00:00",
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.297,
+  "median_ppm": 19002.63,
+  "deviation": -0.2977,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49862389": {
@@ -96762,10 +96158,10 @@
   "deal_since": "2026-12-01T10:53:57+00:00",
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.297,
+  "median_ppm": 19002.63,
+  "deviation": -0.2977,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048157369": {
@@ -96899,10 +96295,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048466476": {
@@ -97202,10 +96598,10 @@
   "floors_total": 4,
   "market": "pierwotny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2043,
+  "median_ppm": 19002.63,
+  "deviation": -0.2051,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68696796": {
@@ -97460,10 +96856,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68696272": {
@@ -97491,10 +96887,10 @@
     "price": 710000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1116299697": {
@@ -97718,10 +97114,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1116207905": {
@@ -98022,10 +97418,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49881213": {
@@ -98054,10 +97450,10 @@
     "price": 710000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49875003": {
@@ -98667,10 +98063,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0365,
+  "median_ppm": 15121.95,
+  "deviation": -0.037,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048474859": {
@@ -98699,10 +98095,10 @@
     "price": 710000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048472272": {
@@ -98929,7 +98325,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-02T10:48:32+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-02T10:48:32+00:00",
@@ -98960,7 +98356,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-02T10:48:32+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-02T10:48:32+00:00",
@@ -98991,7 +98387,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-02T10:48:32+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-02T10:48:32+00:00",
@@ -99659,10 +99055,10 @@
    }
   ],
   "deal_since": "2026-12-03T15:02:38+00:00",
-  "median_ppm": 15114.17,
-  "deviation": -0.1227,
+  "median_ppm": 15121.95,
+  "deviation": -0.1232,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1116454104": {
@@ -99692,10 +99088,10 @@
    }
   ],
   "deal_since": "2026-12-03T15:02:38+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.323,
+  "median_ppm": 19002.63,
+  "deviation": -0.3237,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:49903531": {
@@ -100213,7 +99609,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-04T08:56:06+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-04T08:56:06+00:00",
@@ -101412,10 +100808,10 @@
   ],
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49946777": {
@@ -101728,10 +101124,10 @@
   ],
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.0005,
+  "median_ppm": 15121.95,
+  "deviation": -0.001,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048466221": {
@@ -101787,7 +101183,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-04T19:02:04+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-04T19:02:04+00:00",
@@ -102177,10 +101573,10 @@
    }
   ],
   "deal_since": "2026-12-05T13:18:35+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.318,
+  "median_ppm": 19002.63,
+  "deviation": -0.3187,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1116906469": {
@@ -102436,10 +101832,10 @@
     "price": 780000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.1146,
+  "median_ppm": 15121.95,
+  "deviation": 0.1141,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49960907": {
@@ -102708,7 +102104,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-05T13:18:35+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-05T13:18:35+00:00",
@@ -102743,7 +102139,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-05T13:18:35+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-05T13:18:35+00:00",
@@ -103891,10 +103287,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3043,
+  "median_ppm": 19002.63,
+  "deviation": -0.305,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68710777": {
@@ -104477,10 +103873,10 @@
     "price": 769000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.0993,
+  "median_ppm": 17734.69,
+  "deviation": -0.0985,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": false
  },
  "olx:1117290222": {
@@ -105392,7 +104788,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-07T15:16:46+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-07T15:16:46+00:00",
@@ -105654,10 +105050,10 @@
     "price": 750000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.101,
+  "median_ppm": 17734.69,
+  "deviation": -0.1002,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "otodom:68714562": {
@@ -105749,10 +105145,10 @@
     "price": 750000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.101,
+  "median_ppm": 17734.69,
+  "deviation": -0.1002,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "olx:1117405795": {
@@ -107129,7 +106525,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-08T18:19:56+00:00",
-  "last_seen": "2026-12-20T20:03:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-08T18:19:56+00:00",
@@ -108018,10 +107414,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0485,
+  "median_ppm": 15121.95,
+  "deviation": 0.048,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68718923": {
@@ -108182,10 +107578,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0485,
+  "median_ppm": 15121.95,
+  "deviation": 0.048,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49994132": {
@@ -108375,10 +107771,10 @@
     "price": 729000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": 0.0485,
+  "median_ppm": 15121.95,
+  "deviation": 0.048,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048529329": {
@@ -108647,10 +108043,10 @@
   "build_year": 1983,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2693,
+  "median_ppm": 19002.63,
+  "deviation": -0.27,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68722589": {
@@ -108842,7 +108238,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-09T20:53:28+00:00",
-  "last_seen": "2026-12-20T20:03:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-09T20:53:28+00:00",
@@ -108916,10 +108312,10 @@
    }
   ],
   "deal_since": "2026-12-09T20:53:28+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.2693,
+  "median_ppm": 19002.63,
+  "deviation": -0.27,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1117857132": {
@@ -108948,10 +108344,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.016,
+  "median_ppm": 15121.95,
+  "deviation": -0.0165,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "olx:1117841884": {
@@ -109279,10 +108675,10 @@
     "price": 699000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.016,
+  "median_ppm": 15121.95,
+  "deviation": -0.0165,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:49999113": {
@@ -109311,10 +108707,10 @@
     "price": 750000.0
    }
   ],
-  "median_ppm": 17749.29,
-  "deviation": -0.1095,
+  "median_ppm": 17734.69,
+  "deviation": -0.1087,
   "group": "mieszkanie, Praga-Północ, Warszawa, 35-50 m²",
-  "group_size": 126,
+  "group_size": 125,
   "deal": true
  },
  "gratka:49999092": {
@@ -109639,10 +109035,10 @@
     "price": 675000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0375,
+  "median_ppm": 15121.95,
+  "deviation": -0.038,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "morizon:mzn2048456403": {
@@ -109800,7 +109196,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-09T20:53:28+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-09T20:53:28+00:00",
@@ -109831,7 +109227,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-09T20:53:28+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-09T20:53:28+00:00",
@@ -109862,7 +109258,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-09T20:53:28+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-09T20:53:28+00:00",
@@ -109897,7 +109293,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-09T20:53:28+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-09T20:53:28+00:00",
@@ -110177,10 +109573,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2202,
+  "median_ppm": 19002.63,
+  "deviation": -0.221,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68723519": {
@@ -110630,7 +110026,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-10T10:22:39+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-10T10:22:39+00:00",
@@ -111461,7 +110857,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-11T05:50:30+00:00",
@@ -111492,7 +110888,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-11T05:50:30+00:00",
@@ -111523,7 +110919,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-11T05:50:30+00:00",
@@ -111554,7 +110950,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-11T05:50:30+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-11T05:50:30+00:00",
@@ -111734,10 +111130,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2457,
+  "median_ppm": 15121.95,
+  "deviation": -0.2461,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68729420": {
@@ -112722,10 +112118,10 @@
   "build_year": 1994,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2151,
+  "median_ppm": 19002.63,
+  "deviation": -0.2159,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048257348": {
@@ -113275,10 +112671,10 @@
     "price": 685000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0713,
+  "median_ppm": 15121.95,
+  "deviation": -0.0718,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68730798": {
@@ -113407,10 +112803,10 @@
     "price": 685000.0
    }
   ],
-  "median_ppm": 15114.17,
-  "deviation": -0.0713,
+  "median_ppm": 15121.95,
+  "deviation": -0.0718,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "gratka:50024672": {
@@ -114050,10 +113446,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.215,
+  "median_ppm": 19002.63,
+  "deviation": -0.2158,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68732287": {
@@ -114636,7 +114032,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-13T23:45:43+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-13T23:45:43+00:00",
@@ -116095,7 +115491,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-14T13:59:37+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-14T13:59:37+00:00",
@@ -116327,10 +115723,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1532,
+  "median_ppm": 15121.95,
+  "deviation": -0.1536,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68737210": {
@@ -116731,10 +116127,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1532,
+  "median_ppm": 15121.95,
+  "deviation": -0.1536,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:50036534": {
@@ -116839,10 +116235,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.2595,
+  "median_ppm": 19002.63,
+  "deviation": -0.2603,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:50032163": {
@@ -117079,10 +116475,10 @@
   "build_year": 1957,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1532,
+  "median_ppm": 15121.95,
+  "deviation": -0.1536,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048555755": {
@@ -117175,7 +116571,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-15T11:25:20+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-15T11:25:20+00:00",
@@ -117288,10 +116684,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68740198": {
@@ -117691,10 +117087,10 @@
    }
   ],
   "deal_since": "2026-12-16T05:55:39+00:00",
-  "median_ppm": 18983.58,
-  "deviation": -0.301,
+  "median_ppm": 19002.63,
+  "deviation": -0.3017,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "olx:1119134719": {
@@ -117793,10 +117189,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "gratka:50038267": {
@@ -117964,10 +117360,10 @@
   "build_year": 1972,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.301,
+  "median_ppm": 19002.63,
+  "deviation": -0.3017,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "gratka:50037647": {
@@ -118100,10 +117496,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1005,
+  "median_ppm": 15121.95,
+  "deviation": -0.1009,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048557035": {
@@ -118295,7 +117691,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-16T05:55:39+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-16T05:55:39+00:00",
@@ -118331,7 +117727,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-16T05:55:39+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-16T05:55:39+00:00",
@@ -119143,7 +118539,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-16T17:12:00+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-16T17:12:00+00:00",
@@ -119172,7 +118568,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-16T17:12:00+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-16T17:12:00+00:00",
@@ -119203,7 +118599,7 @@
   "source": "otodom",
   "search": "Domy",
   "first_seen": "2026-12-16T17:12:00+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-16T17:12:00+00:00",
@@ -119389,10 +118785,10 @@
   "build_year": 1973,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.215,
+  "median_ppm": 19002.63,
+  "deviation": -0.2158,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "otodom:68743266": {
@@ -119492,10 +118888,10 @@
   "build_year": 1969,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1568,
+  "median_ppm": 15121.95,
+  "deviation": -0.1572,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "otodom:68743144": {
@@ -122830,10 +122226,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 18983.58,
-  "deviation": -0.3261,
+  "median_ppm": 19002.63,
+  "deviation": -0.3267,
   "group": "mieszkanie, Mokotów, Warszawa, 50-70 m²",
-  "group_size": 418,
+  "group_size": 420,
   "deal": true
  },
  "morizon:mzn2048390979": {
@@ -122866,10 +122262,10 @@
   "build_year": 1975,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.1872,
+  "median_ppm": 15121.95,
+  "deviation": -0.1876,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "morizon:mzn2048556417": {
@@ -123040,10 +122436,10 @@
   "build_year": 1976,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": 0.0694,
+  "median_ppm": 15121.95,
+  "deviation": 0.0689,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": false
  },
  "otodom:68748408": {
@@ -123238,7 +122634,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T18:52:21+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T18:52:21+00:00",
@@ -123368,7 +122764,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -123471,7 +122867,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -123506,7 +122902,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -123541,7 +122937,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -123577,7 +122973,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -123612,7 +123008,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-18T23:41:49+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-18T23:41:49+00:00",
@@ -124073,7 +123469,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T05:07:43+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T05:07:43+00:00",
@@ -124143,7 +123539,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T05:07:43+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T05:07:43+00:00",
@@ -124176,7 +123572,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T12:00:05+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T12:00:05+00:00",
@@ -124188,10 +123584,10 @@
   "build_year": 1970,
   "market": "wtórny",
   "details_checked": true,
-  "median_ppm": 15114.17,
-  "deviation": -0.2187,
+  "median_ppm": 15121.95,
+  "deviation": -0.2191,
   "group": "mieszkanie, Targówek, Warszawa, 35-50 m²",
-  "group_size": 192,
+  "group_size": 193,
   "deal": true
  },
  "olx:1099438843": {
@@ -124309,7 +123705,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T17:01:15+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T17:01:15+00:00",
@@ -124344,7 +123740,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T21:15:03+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T21:15:03+00:00",
@@ -124379,7 +123775,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T21:15:03+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T21:15:03+00:00",
@@ -124544,7 +123940,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-19T21:15:03+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-19T21:15:03+00:00",
@@ -124615,7 +124011,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T08:06:43+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T08:06:43+00:00",
@@ -124647,7 +124043,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124682,7 +124078,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124717,7 +124113,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124752,7 +124148,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124787,7 +124183,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124822,7 +124218,7 @@
   "source": "otodom",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124858,7 +124254,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124890,7 +124286,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124923,7 +124319,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124955,7 +124351,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -124987,7 +124383,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -125019,7 +124415,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -125054,7 +124450,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T14:30:55+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T14:30:55+00:00",
@@ -125089,7 +124485,7 @@
   "source": "olx",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T20:03:07+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T20:03:07+00:00",
@@ -125122,7 +124518,7 @@
   "source": "gratka",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T23:32:07+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T23:32:07+00:00",
@@ -125158,7 +124554,7 @@
   "source": "morizon",
   "search": "Mieszkania",
   "first_seen": "2026-12-20T23:32:07+00:00",
-  "last_seen": "2026-12-20T23:32:07+00:00",
+  "last_seen": "2026-12-21T05:36:16+00:00",
   "price_history": [
    {
     "date": "2026-12-20T23:32:07+00:00",
