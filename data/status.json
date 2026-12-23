@@ -1,18 +1,18 @@
 {
- "run_at": "2026-12-22T21:26:48+00:00",
+ "run_at": "2026-12-23T02:16:54+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 9,
+   "matched": 8,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 49,
+   "found": 50,
    "matched": 10,
    "error": null,
    "search": "Mieszkania"
@@ -20,7 +20,7 @@
   {
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
-   "found": 37,
+   "found": 36,
    "matched": 8,
    "error": null,
    "search": "Mieszkania"
@@ -28,8 +28,8 @@
   {
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
-   "found": 37,
-   "matched": 10,
+   "found": 36,
+   "matched": 17,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 50,
+   "found": 48,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -86,42 +86,23 @@
    "error": null
   }
  ],
- "new": 13,
+ "new": 2,
  "drops": 0,
  "new_keys": [
-  "otodom:68756551",
-  "otodom:68756547",
-  "otodom:68756501",
-  "otodom:68756473",
-  "otodom:68756197",
-  "gratka:50070173",
-  "gratka:50069824",
-  "morizon:mzn2048588322",
-  "morizon:mzn2047500903",
-  "morizon:mzn2048588181",
-  "otodom:68756241",
-  "otodom:68756190",
-  "otodom:68756189"
+  "morizon:mzn2048300078",
+  "morizon:mzn2048300063"
  ],
  "drop_events": [],
  "new_deals": [
-  "otodom:68756551",
-  "otodom:68756501",
-  "otodom:68756473",
-  "otodom:68756197",
-  "gratka:50070173",
-  "gratka:50069824",
-  "morizon:mzn2048588322",
-  "morizon:mzn2047500903",
-  "morizon:mzn2048588181",
-  "otodom:68756241"
+  "morizon:mzn2048300078",
+  "morizon:mzn2048300063"
  ],
  "details": {
   "checked": 10,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 19338,
+ "market_size": 19340,
  "requests": 19,
  "notifications": {}
 }
