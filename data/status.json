@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-24T13:49:23+00:00",
+ "run_at": "2026-12-24T19:58:20+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
-   "found": 22,
+   "found": 24,
    "matched": 9,
    "error": null,
    "search": "Mieszkania"
@@ -13,7 +13,7 @@
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
    "found": 46,
-   "matched": 14,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 35,
-   "matched": 11,
+   "matched": 8,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 50,
+   "found": 49,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -86,43 +86,20 @@
    "error": null
   }
  ],
- "new": 14,
+ "new": 2,
  "drops": 0,
  "new_keys": [
-  "otodom:68759558",
-  "otodom:68759483",
-  "otodom:68759318",
-  "olx:1120578564",
-  "olx:1086119108",
-  "olx:1120565996",
-  "olx:1120565995",
-  "olx:1107309455",
-  "gratka:50073820",
-  "gratka:50073649",
-  "morizon:mzn2048589695",
-  "morizon:mzn2048589577",
-  "morizon:mzn2045503180",
-  "otodom:68759488"
+  "olx:1120600477",
+  "olx:1120599220"
  ],
  "drop_events": [],
- "new_deals": [
-  "otodom:68759558",
-  "otodom:68759483",
-  "otodom:68759318",
-  "olx:1120578564",
-  "olx:1086119108",
-  "olx:1107309455",
-  "gratka:50073820",
-  "gratka:50073649",
-  "morizon:mzn2048589695",
-  "morizon:mzn2048589577"
- ],
+ "new_deals": [],
  "details": {
-  "checked": 10,
+  "checked": 1,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 19109,
- "requests": 19,
+ "market_size": 19044,
+ "requests": 10,
  "notifications": {}
 }
