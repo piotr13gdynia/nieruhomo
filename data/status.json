@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-26T05:50:02+00:00",
+ "run_at": "2026-12-26T12:58:28+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
-   "found": 33,
+   "found": 36,
    "matched": 13,
    "error": null,
    "search": "Mieszkania"
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 48,
-   "matched": 13,
+   "found": 49,
+   "matched": 15,
    "error": null,
    "search": "Mieszkania"
   },
@@ -21,7 +21,7 @@
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
    "found": 34,
-   "matched": 2,
+   "matched": 3,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 35,
-   "matched": 13,
+   "matched": 12,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 48,
+   "found": 51,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -86,21 +86,35 @@
    "error": null
   }
  ],
- "new": 1,
+ "new": 10,
  "drops": 0,
  "new_keys": [
-  "olx:1120727942"
+  "otodom:68760666",
+  "olx:1120781926",
+  "olx:1114878887",
+  "olx:1110763228",
+  "olx:1120759034",
+  "olx:1120752126",
+  "olx:1120752124",
+  "olx:1120752145",
+  "gratka:50076622",
+  "morizon:mzn2048580440"
  ],
  "drop_events": [],
  "new_deals": [
-  "olx:1120727942"
+  "otodom:68760666",
+  "olx:1120781926",
+  "olx:1114878887",
+  "olx:1120759034",
+  "gratka:50076622",
+  "morizon:mzn2048580440"
  ],
  "details": {
-  "checked": 0,
+  "checked": 3,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 18687,
- "requests": 9,
+ "market_size": 18584,
+ "requests": 12,
  "notifications": {}
 }
