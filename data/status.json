@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T23:58:17+00:00",
+ "run_at": "2026-12-26T05:50:02+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 47,
-   "matched": 11,
+   "found": 48,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 51,
+   "found": 48,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -89,18 +89,18 @@
  "new": 1,
  "drops": 0,
  "new_keys": [
-  "otodom:68760354"
+  "olx:1120727942"
  ],
  "drop_events": [],
  "new_deals": [
-  "otodom:68760354"
+  "olx:1120727942"
  ],
  "details": {
-  "checked": 1,
+  "checked": 0,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 18826,
- "requests": 10,
+ "market_size": 18687,
+ "requests": 9,
  "notifications": {}
 }
