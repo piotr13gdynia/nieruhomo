@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-27T23:50:03+00:00",
+ "run_at": "2026-12-28T06:24:04+00:00",
  "sources": [
   {
    "source": "otodom",
@@ -12,8 +12,8 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 14,
+   "found": 52,
+   "matched": 15,
    "error": null,
    "search": "Mieszkania"
   },
@@ -86,31 +86,17 @@
    "error": null
   }
  ],
- "new": 9,
+ "new": 0,
  "drops": 0,
- "new_keys": [
-  "otodom:68762206",
-  "otodom:68762092",
-  "otodom:68762071",
-  "otodom:68762067",
-  "olx:1121017208",
-  "olx:1121014373",
-  "olx:1121013590",
-  "gratka:50088692",
-  "morizon:mzn2048603760"
- ],
+ "new_keys": [],
  "drop_events": [],
- "new_deals": [
-  "otodom:68762206",
-  "gratka:50088692",
-  "morizon:mzn2048603760"
- ],
+ "new_deals": [],
  "details": {
-  "checked": 6,
+  "checked": 0,
   "errors": 0
  },
  "groups_rated": 97,
- "market_size": 18274,
- "requests": 15,
+ "market_size": 18114,
+ "requests": 9,
  "notifications": {}
 }
