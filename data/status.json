@@ -1,19 +1,19 @@
 {
- "run_at": "2026-12-31T01:01:32+00:00",
+ "run_at": "2026-12-31T09:23:17+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 9,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Bfilter_float_price%3Ato%5D=800000&search%5Border%5D=created_at%3Adesc",
-   "found": 51,
-   "matched": 14,
+   "found": 52,
+   "matched": 10,
    "error": null,
    "search": "Mieszkania"
   },
@@ -62,7 +62,7 @@
   {
    "source": "olx",
    "url": "https://www.olx.pl/nieruchomosci/mieszkania/sprzedaz/warszawa/?search%5Border%5D=created_at%3Adesc",
-   "found": 49,
+   "found": 52,
    "matched": 0,
    "error": null,
    "search": "Rynek (do median)",
@@ -86,17 +86,29 @@
    "error": null
   }
  ],
- "new": 0,
- "drops": 0,
- "new_keys": [],
- "drop_events": [],
- "new_deals": [],
+ "new": 3,
+ "drops": 1,
+ "new_keys": [
+  "otodom:68770573",
+  "olx:1121579559",
+  "olx:1089158452"
+ ],
+ "drop_events": [
+  {
+   "key": "olx:1096235637",
+   "old": 785727.0,
+   "new": 785462.0
+  }
+ ],
+ "new_deals": [
+  "olx:1089158452"
+ ],
  "details": {
-  "checked": 10,
+  "checked": 9,
   "errors": 0
  },
  "groups_rated": 98,
- "market_size": 18049,
- "requests": 19,
+ "market_size": 17966,
+ "requests": 18,
  "notifications": {}
 }
