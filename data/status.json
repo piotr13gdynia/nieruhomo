@@ -1,11 +1,11 @@
 {
- "run_at": "2027-01-01T23:34:31+00:00",
+ "run_at": "2027-01-02T06:06:20+00:00",
  "sources": [
   {
    "source": "otodom",
    "url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa/warszawa/warszawa?priceMax=800000&by=LATEST&direction=DESC",
    "found": 36,
-   "matched": 8,
+   "matched": 9,
    "error": null,
    "search": "Mieszkania"
   },
@@ -21,7 +21,7 @@
    "source": "gratka",
    "url": "https://gratka.pl/nieruchomosci/mieszkania/warszawa?cena-calkowita%3Amax=800000&sort=newest",
    "found": 37,
-   "matched": 14,
+   "matched": 13,
    "error": null,
    "search": "Mieszkania"
   },
@@ -29,7 +29,7 @@
    "source": "morizon",
    "url": "https://www.morizon.pl/mieszkania/warszawa/?ps%5Bprice_to%5D=800000",
    "found": 37,
-   "matched": 15,
+   "matched": 16,
    "error": null,
    "search": "Mieszkania"
   },
@@ -86,27 +86,23 @@
    "error": null
   }
  ],
- "new": 5,
+ "new": 2,
  "drops": 0,
  "new_keys": [
-  "otodom:68772428",
-  "otodom:68772360",
-  "olx:1121833010",
-  "olx:1121817902",
-  "olx:1005598295"
+  "otodom:68772612",
+  "olx:1121860525"
  ],
  "drop_events": [],
  "new_deals": [
-  "otodom:68772428",
-  "otodom:68772360",
-  "olx:1121817902"
+  "otodom:68772612",
+  "olx:1121860525"
  ],
  "details": {
-  "checked": 6,
+  "checked": 1,
   "errors": 0
  },
  "groups_rated": 98,
- "market_size": 17670,
- "requests": 15,
+ "market_size": 17673,
+ "requests": 10,
  "notifications": {}
 }
